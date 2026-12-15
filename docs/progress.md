@@ -37,7 +37,7 @@
 - 其他待辦：所有內容（15 塊肌肉、27 個部位、5 個常見問題）都需要專業審核，清單在 `docs/content-review.md`；示範影片都還是佔位檔。
 - 研究實證有兩處發布前要核對原文（見下方「研究實證」）：JOSPT 2023 足跟痛指引的 A 級建議、NICE NG59 目前的文字。
 - 新電腦設定：
-  1. 安裝 Git 與 Node（LTS），`git clone https://github.com/bojunlee/sports_massage.git`（私人 repo，需先登入 GitHub）。
+  1. 安裝 Git 與 Node（LTS），`git clone https://github.com/bojunlee/massage-stretch-atlas.git`（公開 repo）。
   2. `npm ci` 安裝套件。
   3. `npm test`（單元測試，95 個）與 `npm run e2e`（Playwright，37 個；使用本機 Edge，不另外下載瀏覽器）確認環境正常。
   4. `npm run dev` 開 http://localhost:5173 。
@@ -321,6 +321,7 @@
 
 - 全部 15 塊 MVP 肌肉的內容都需要專業人員審核，審核清單在 `docs/content-review.md`。審核通過的肌肉把 `reviewed` 改成 `true`。
 - 觸控操作（單指旋轉、雙指縮放）由 three 的 OrbitControls 提供，還沒在實體手機或平板上測過。
-- git remote：origin → https://github.com/bojunlee/sports_massage.git（master）；部署暫不處理（2026-12-13 使用者決定）。
+- git remote：origin → https://github.com/bojunlee/massage-stretch-atlas.git（main），公開開源；推送到 main 會由 GitHub Actions 部署到 GitHub Pages（https://bojunlee.github.io/massage-stretch-atlas/）。
+- 2026-12-15 從私人 repo sports_massage（舊資料夾「運動」）移到這裡開發：只帶過最新版本、沒有帶過歷程，避免 commit 帶出公司 email。這個資料夾的 git 作者設成 GitHub 隱私信箱（只設在本 repo 的 git config）；舊 repo 保留不再更新，之前的 commit 編號都在舊 repo 裡。
 - 2026-12-13 範圍調整（詳見 `docs/spec-massage-areas.md`「2026-12-13 使用者決定」）：部位新增「基礎解剖」分頁（併入 ticket 17、16）；頭部不加入；常見問題照做；手法示範未來以動畫為主、影片為輔；文化知識分頁尚未決定。
 - 手法動畫欄位（2026-12-13）：維持預留的「動畫檔路徑」；3D 示範試做後移除，見「手法示範動畫」。
