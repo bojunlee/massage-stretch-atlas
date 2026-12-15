@@ -1,0 +1,41 @@
+name: 內容錯誤或安全疑慮
+description: 手法、拉伸、禁忌或基礎解剖寫錯，或可能不安全
+labels: ["內容"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: 哪個部位或肌肉
+      placeholder: 例如：後頸與肩上、梨狀肌
+    validations:
+      required: true
+  - type: input
+    id: item
+    attributes:
+      label: 哪個手法或拉伸
+      placeholder: 例如：按（激痛點）、仰臥 4 字拉伸
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 哪裡有問題
+      description: 寫錯的地方、可能的風險，以及你建議的改法
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: 依據（選填）
+      description: 研究、教科書、臨床指引或實務經驗，有連結更好
+  - type: dropdown
+    id: background
+    attributes:
+      label: 你的背景（選填）
+      options:
+        - 按摩／推拿從業人員
+        - 物理治療師
+        - 醫師或其他醫療人員
+        - 運動相關（教練、防護員等）
+        - 一般使用者
+        - 其他

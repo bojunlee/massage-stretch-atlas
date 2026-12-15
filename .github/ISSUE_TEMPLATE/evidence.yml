@@ -1,0 +1,23 @@
+name: 研究實證
+description: 引用的研究不支持說明，或有更好的研究可以參考
+labels: ["研究實證"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: 哪個部位、肌肉或常見問題，以及哪個手法或拉伸
+      placeholder: 例如：前臂掌側・屈腕肌伸展
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 哪裡有問題
+      description: 例如：說明和研究結果不一致、研究對象不同、等級標錯
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: 建議的研究
+      description: 請附上 DOI 或 PubMed 連結

@@ -1,0 +1,2215 @@
+{
+  "muscles": [
+    {
+      "id": "rhomboid",
+      "nameZh": "菱形肌",
+      "nameEn": "Rhomboid",
+      "region": "背",
+      "layer": "深層",
+      "aliases": [
+        "菱狀肌",
+        "大菱形肌",
+        "小菱形肌",
+        "Rhomboids"
+      ],
+      "meshes": [
+        "Rhomboid major muscle",
+        "Rhomboid minor muscle"
+      ],
+      "origin": "C7–T5 棘突（小菱形肌：C7–T1；大菱形肌：T2–T5）",
+      "insertion": "肩胛骨內側緣（肩胛棘根部至下角）",
+      "action": "肩胛骨內收（後縮）、上提與下迴旋；穩定肩胛骨貼合胸廓",
+      "techniques": [
+        {
+          "type": "揉",
+          "video": "videos/placeholder.mp4",
+          "clientPosition": "俯臥",
+          "steps": [
+            "客人俯臥，可將同側手背放在下背部，讓肩胛骨內側緣稍微翹起、肌肉更好觸及",
+            "以掌根放在脊柱與肩胛骨內側緣之間，由上（C7 高度）往下做環狀揉動",
+            "先輕後重，逐步加深，整片區域來回 3–4 趟"
+          ],
+          "pressureAndDuration": "中等力道，約 3–5 分鐘，作為放鬆與暖身",
+          "contraindications": [
+            "避免直接重壓脊椎棘突",
+            "骨質疏鬆、肋骨曾骨折者降低力道",
+            "皮膚破損、急性發炎或腫脹處避開"
+          ],
+          "evidence": {
+            "level": "很低",
+            "summary": "沒有針對肩胛之間（菱形肌）的專門研究。慢性頸痛的按摩試驗通常會一起處理上背，效果大約維持 4 週。",
+            "sources": [
+              {
+                "label": "Sherman 2009，Clin J Pain",
+                "url": "https://doi.org/10.1097/AJP.0b013e31818b7912"
+              }
+            ]
+          }
+        },
+        {
+          "type": "推",
+          "video": "videos/placeholder.mp4",
+          "clientPosition": "俯臥",
+          "steps": [
+            "以拇指指腹或指節，從脊柱旁開始",
+            "順著肌纖維方向，斜向外下方推到肩胛骨內側緣",
+            "每條推線重複 3–5 次，由上到下逐條覆蓋 C7–T5 範圍"
+          ],
+          "pressureAndDuration": "中等偏深、速度放慢，約 3–5 分鐘",
+          "contraindications": [
+            "不要推在肩胛骨骨緣上",
+            "客人反映刺痛或麻感時立即減輕或停止",
+            "皮膚破損、急性發炎處避開"
+          ],
+          "evidence": {
+            "level": "很低",
+            "summary": "沒有針對肩胛之間（菱形肌）的專門研究。慢性頸痛的按摩試驗通常會一起處理上背，效果大約維持 4 週。",
+            "sources": [
+              {
+                "label": "Sherman 2009，Clin J Pain",
+                "url": "https://doi.org/10.1097/AJP.0b013e31818b7912"
+              }
+            ]
+          }
+        },
+        {
+          "type": "點",
+          "video": "videos/placeholder.mp4",
+          "clientPosition": "俯臥",
+          "steps": [
+            "沿肩胛骨內側緣觸診，找出明顯壓痛或緊繃的條索點",
+            "以拇指或肘尖垂直點按，緩慢加壓到客人可接受的酸脹程度",
+            "持續按壓 30–90 秒，感覺組織放鬆後再慢慢放開"
+          ],
+          "pressureAndDuration": "依客人耐受度調整，痛感約 10 分中的 6–7 分以內；每點 30–90 秒",
+          "contraindications": [
+            "勿壓在肋間隙，避免肋間不適",
+            "服用抗凝血藥物、易瘀青者減輕力道",
+            "骨質疏鬆者避免使用肘尖"
+          ],
+          "evidence": {
+            "level": "很低",
+            "summary": "沒有針對肩胛之間（菱形肌）的專門研究。慢性頸痛的按摩試驗通常會一起處理上背，效果大約維持 4 週。",
+            "sources": [
+              {
+                "label": "Sherman 2009，Clin J Pain",
+                "url": "https://doi.org/10.1097/AJP.0b013e31818b7912"
+              }
+            ]
+          }
+        }
+      ],
+      "stretches": [
+        {
+          "name": "抱胸前伸",
+          "video": "videos/placeholder.mp4",
+          "steps": [
+            "站姿或坐姿，雙手在胸前交握，手臂向前伸直",
+            "低頭、背部向後拱起，像抱住一顆大球，讓兩側肩胛骨往外分開",
+            "感覺兩側肩胛骨之間有拉伸感，保持自然呼吸"
+          ],
+          "holdSeconds": 30,
+          "reps": 3,
+          "sets": 1,
+          "cautions": [
+            "以溫和的拉伸感為準，不應出現刺痛",
+            "肩關節不適者可降低手臂高度",
+            "不要憋氣"
+          ],
+          "evidence": {
+            "level": "間接證據",
+            "summary": "沒有找到這個伸展的專門研究。通用的伸展劑量研究（原研究對象是大腿後側）顯示每次停 30 秒、連續數週就能增加柔軟度，推論到菱形肌；ACSM 立場聲明也建議每個伸展動作累計約 60 秒、每週至少 2 天。本動作 30 秒 × 3 次已超過這個總量。",
+            "sources": [
+              {
+                "label": "Bandy 1997，Phys Ther",
+                "url": "https://doi.org/10.1093/ptj/77.10.1090"
+              },
+              {
+                "label": "Garber 2011，ACSM 立場聲明",
+                "url": "https://doi.org/10.1249/MSS.0b013e318213fefb"
+              }
+            ]
+          }
+        },
+        {
+          "name": "手臂交叉拉肩胛",
+          "video": "videos/placeholder.mp4",
+          "steps": [
+            "一手伸直橫過胸前，另一手扣住其手肘",
+            "將手臂往對側胸口方向輕拉，同時讓被拉的那側肩胛骨往前、往外滑",
+            "身體不要跟著旋轉，換邊重複"
+          ],
+          "holdSeconds": 30,
+          "reps": 2,
+          "sets": 1,
+          "cautions": [
+            "肩膀前側有夾擠痛時停止",
+            "拉的方向放在手肘上方，避免直接壓在肘關節"
+          ],
+          "evidence": {
+            "level": "間接證據",
+            "summary": "有一個試驗讓肩膀內旋受限（後肩緊）的人做 4 週手臂交叉伸展，內旋角度增加明顯多於不做的人；原研究看的是後肩，推論到同一個動作對肩胛周圍的拉伸，受試者沒有肩痛、人數也少。ACSM 立場聲明建議每個伸展動作累計約 60 秒，本動作 30 秒 × 2 次符合。",
+            "sources": [
+              {
+                "label": "McClure 2007，JOSPT",
+                "url": "https://doi.org/10.2519/jospt.2007.2337"
+              },
+              {
+                "label": "Garber 2011，ACSM 立場聲明",
+                "url": "https://doi.org/10.1249/MSS.0b013e318213fefb"
+              }
+            ]
+          }
+        }
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "sternocleidomastoid",
+      "nameZh": "胸鎖乳突肌",
+      "nameEn": "Sternocleidomastoid",
+      "region": "頸",
+      "layer": "淺層",
+      "aliases": [
+        "胸鎖乳頭肌",
+        "SCM"
+      ],
+      "meshes": [
+        "Sternocleidomastoid muscle"
+      ],
+      "origin": "胸骨柄上緣（胸骨頭）、鎖骨內側 1/3（鎖骨頭）",
+      "insertion": "顳骨乳突、上項線外側",
+      "action": "單側：頭頸向同側側屈、臉轉向對側；雙側：頸部屈曲、頭部前伸；協助吸氣",
+      "techniques": [
+        {
+          "type": "拿",
+          "video": "videos/placeholder.mp4",
+          "clientPosition": "仰臥",
+          "steps": [
+            "客人仰臥，頭稍微轉向要處理的一側，讓肌肉放鬆",
+            "以拇指與食指、中指輕輕捏起肌腹（從耳後斜向胸骨的肌肉）",
+            "由耳後往下輕捏到鎖骨上方，每處停留 10–20 秒"
+          ],
+          "pressureAndDuration": "輕力道，約 2 分鐘",
+          "contraindications": [
+            "只捏起肌肉，不要往頸部深處壓（頸動脈在肌肉內側深處）",
+            "一次只處理一側",
+            "頭暈、高血壓未控制、頸動脈疾病者不做"
+          ],
+          "evidence": {
+            "level": "低",
+            "summary": "頭頸部軟組織按摩（含胸鎖乳突肌、上斜方肌、枕下肌群的激痛點）可以減少緊張型頭痛的強度與次數，但證據等級低；有一個安慰劑對照試驗發現，按摩組和安慰劑組的頭痛次數都下降，差別不大。",
+            "sources": [
+              {
+                "label": "Kamonseki 2022，緊張型頭痛統合分析",
+                "url": "https://doi.org/10.1080/09638288.2020.1813817"
+              },
+              {
+                "label": "Moraska 2015，Clin J Pain",
+                "url": "https://doi.org/10.1097/AJP.0000000000000091"
+              }
+            ]
+          }
+        },
+        {
+          "type": "揉",
+          "video": "videos/placeholder.mp4",
+          "clientPosition": "仰臥",
+          "steps": [
+            "以指腹在乳突下方的肌肉附著處做小範圍環狀揉動",
+            "再沿肌腹往下輕揉到胸骨與鎖骨附著處",
+            "每段 3–5 圈"
+          ],
+          "pressureAndDuration": "輕力道，約 2 分鐘",
+          "contraindications": [
+            "不要在頸前或頸側前方深壓",
+            "一次只處理一側",
+            "頭暈時立即停止"
+          ],
+          "evidence": {
+            "level": "低",
+            "summary": "頭頸部軟組織按摩（含胸鎖乳突肌、上斜方肌、枕下肌群的激痛點）可以減少緊張型頭痛的強度與次數，但證據等級低；有一個安慰劑對照試驗發現，按摩組和安慰劑組的頭痛次數都下降，差別不大。",
+            "sources": [
+              {
+                "label": "Kamonseki 2022，緊張型頭痛統合分析",
+                "url": "https://doi.org/10.1080/09638288.2020.1813817"
+              },
+              {
+                "label": "Moraska 2015，Clin J Pain",
+                "url": "https://doi.org/10.1097/AJP.0000000000000091"
+              }
+            ]
+          }
+        }
+      ],
+      "stretches": [
+        {
+          "name": "側倒轉頭仰望",
+          "video": "videos/placeholder.mp4",
+          "steps": [
+            "坐姿，右手放在右側鎖骨上輕輕往下壓住",
+            "頭部先往左側倒，再把臉轉向右側，慢慢抬頭往上看",
+            "感覺右側頸前有拉伸感，換邊重複"
+          ],
+          "holdSeconds": 20,
+          "reps": 3,
+          "sets": 1,
+          "cautions": [
+            "動作要慢、幅度小",
+            "頭暈或眼前發黑時立即停止",
+            "頸椎退化或曾受傷者先確認醫囑"
+          ],
+          "evidence": {
+            "level": "間接證據",
+            "summary": "沒有找到單獨伸展胸鎖乳突肌的研究。頸痛上班族每天 2 次頸肩伸展、連續 4 週，疼痛與頸部功能改善比只拿衛教手冊的人多（單一試驗，原研究是整套頸肩伸展，推論到本動作）。ACSM 立場聲明建議每個伸展動作累計約 60 秒。",
+            "sources": [
+              {
+                "label": "Tunwattanapong 2016，Clin Rehabil",
+                "url": "https://doi.org/10.1177/0269215515575747"
+              },
+              {
+                "label": "Garber 2011，ACSM 立場聲明",
+                "url": "https://doi.org/10.1249/MSS.0b013e318213fefb"
+              }
+            ]
+          }
+        }
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "levator-scapulae",
+      "nameZh": "提肩胛肌",
+      "nameEn": "Levator scapulae",
+      "region": "頸",
+      "layer": "深層",
+      "aliases": [
+        "肩胛提肌",
+        "提肩肌"
+      ],
+      "meshes": [
+        "Levator scapulae"
+      ],
+      "origin": "C1–C4 橫突後結節",
+      "insertion": "肩胛骨內側緣上段（上角至肩胛棘根部）",
+      "action": "肩胛骨上提與下迴旋；頸部向同側側屈與旋轉",
+      "techniques": [
+        {
+          "type": "按",
+          "video": "videos/placeholder.mp4",
+          "clientPosition": "俯臥",
+          "steps": [
+            "客人俯臥，在肩胛骨內上角找到附著點（常有壓痛）",
+            "以拇指指腹在上角上方按壓，力道向下、略向內",
+            "維持按壓 20–30 秒後放鬆，重複 3–5 次"
+          ],
+          "pressureAndDuration": "中等力道，約 2–3 分鐘",
+          "contraindications": [
+            "上角附近是肋骨，力道不要朝胸廓深處直壓",
+            "骨質疏鬆者降低力道",
+            "皮膚破損、急性發炎或腫脹處避開"
+          ],
+          "evidence": {
+            "level": "低",
+            "summary": "慢性頸痛：整體來看，按摩和安慰劑差不多；但劑量足夠時有幫助——每次 60 分鐘、每週 2–3 次、連續 4 週，疼痛與功能明顯改善，每次 30 分鐘則和沒治療差不多。推拿（3 週 6 次）比等待治療少痛約 2 分（0–10）。效果多半在一個月左右後消退。",
+            "sources": [
+              {
+                "label": "Gross 2024，Cochrane 系統性回顧",
+                "url": "https://doi.org/10.1002/14651858.CD004871.pub5"
+              },
+              {
+                "label": "Sherman 2014，Ann Fam Med",
+                "url": "https://doi.org/10.1370/afm.1602"
+              },
+              {
+                "label": "Sherman 2009，Clin J Pain",
+                "url": "https://doi.org/10.1097/AJP.0b013e31818b7912"
+              },
+              {
+                "label": "Pach 2018，推拿治療慢性頸痛",
+                "url": "https://doi.org/10.1089/acm.2017.0209"
+              }
+            ]
+          }
+        },
+        {
+          "type": "揉",
+          "video": "videos/placeholder.mp4",
+          "clientPosition": "坐姿",
+          "steps": [
+            "客人坐姿，頭稍微轉向對側並低頭，讓頸側後方的肌肉繃出",
+            "以拇指或四指指腹，沿頸側後方從肩胛上角往上揉到 C2 附近",
+            "沿肌肉走向來回 3–4 趟"
+          ],
+          "pressureAndDuration": "輕到中等力道，約 3 分鐘",
+          "contraindications": [
+            "只在頸部後外側操作，避開頸前與頸側前方（頸動脈）",
+            "頸椎急性損傷、頭暈或手麻者不做",
+            "皮膚破損、急性發炎或腫脹處避開"
+          ],
+          "evidence": {
+            "level": "低",
+            "summary": "慢性頸痛：整體來看，按摩和安慰劑差不多；但劑量足夠時有幫助——每次 60 分鐘、每週 2–3 次、連續 4 週，疼痛與功能明顯改善，每次 30 分鐘則和沒治療差不多。推拿（3 週 6 次）比等待治療少痛約 2 分（0–10）。效果多半在一個月左右後消退。",
+            "sources": [
+              {
+                "label": "Gross 2024，Cochrane 系統性回顧",
+                "url": "https://doi.org/10.1002/14651858.CD004871.pub5"
+              },
+              {
+                "label": "Sherman 2014，Ann Fam Med",
+                "url": "https://doi.org/10.1370/afm.1602"
+              },
+              {
+                "label": "Sherman 2009，Clin J Pain",
+                "url": "https://doi.org/10.1097/AJP.0b013e31818b7912"
+              },
+              {
+                "label": "Pach 2018，推拿治療慢性頸痛",
+                "url": "https://doi.org/10.1089/acm.2017.0209"
+              }
+            ]
+          }
+        }
+      ],
+      "stretches": [
+        {
+          "name": "低頭看腋下",
+          "video": "videos/placeholder.mp4",
+          "steps": [
+            "坐姿，右手抓住椅子邊緣讓右肩下沉",
+            "頭部轉向左側約 45 度再低頭，像用鼻子看左腋下",
+            "左手輕放在後腦勺，只加手的重量，換邊重複"
+          ],
+          "holdSeconds": 30,
+          "reps": 2,
+          "sets": 1,
+          "cautions": [
+            "拉伸感應在右側頸後到肩胛上角",
+            "不要用力往下拉頭",
+            "頭暈或手臂麻時停止"
+          ],
+          "evidence": {
+            "level": "低",
+            "summary": "頸痛的上班族每天做 2 次頸肩伸展、每週 5 天、連續 4 週，頸痛平均降低約 1.4 分（0–10），每週做 3 次以上的人改善更多（單一試驗）。",
+            "sources": [
+              {
+                "label": "Tunwattanapong 2016，Clin Rehabil",
+                "url": "https://doi.org/10.1177/0269215515575747"
+              }
+            ]
+          }
+        }
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "trapezius",
+      "nameZh": "斜方肌",
+      "nameEn": "Trapezius",
+      "region": "肩",
+      "layer": "淺層",
+      "aliases": [
+        "上斜方肌",
+        "中斜方肌",
+        "下斜方肌",
+        "Traps"
+      ],
+      "meshes": [
+        "Descending part of trapezius muscle",
+        "Transverse part of trapezius muscle",
+        "Ascending part of trapezius muscle"
+      ],
+      "origin": "枕外隆凸、上項線內側 1/3、項韌帶、C7–T12 棘突",
+      "insertion": "鎖骨外側 1/3、肩峰、肩胛棘",
+      "action": "上束：肩胛骨上提與上迴旋，頸部伸展與向同側側屈；中束：肩胛骨內收；下束：肩胛骨下壓與上迴旋",
+      "techniques": [
+        {
+          "type": "拿",
+          "video": "videos/placeholder.mp4",
+          "clientPosition": "坐姿",
+          "steps": [
+            "客人坐姿，雙手放鬆垂放",
+            "站在客人後方，以拇指與其餘四指相對，拿起肩頸交界處的上斜方肌",
+            "提起、揉捏、放下，由頸側往肩峰方向移動，來回 3–5 趟"
+          ],
+          "pressureAndDuration": "中等力道、節奏均勻，約 3–5 分鐘",
+          "contraindications": [
+            "不要捏到頸前側（頸動脈所在）",
+            "頸椎有急性損傷或手術史者先確認醫囑",
+            "皮膚破損、急性發炎或腫脹處避開"
+          ],
+          "evidence": {
+            "level": "低",
+            "summary": "慢性頸痛：整體來看，按摩和安慰劑差不多；但劑量足夠時有幫助——每次 60 分鐘、每週 2–3 次、連續 4 週，疼痛與功能明顯改善，每次 30 分鐘則和沒治療差不多。推拿（3 週 6 次）比等待治療少痛約 2 分（0–10）。效果多半在一個月左右後消退。",
+            "sources": [
+              {
+                "label": "Gross 2024，Cochrane 系統性回顧",
+                "url": "https://doi.org/10.1002/14651858.CD004871.pub5"
+              },
+              {
+                "label": "Sherman 2014，Ann Fam Med",
+                "url": "https://doi.org/10.1370/afm.1602"
+              },
+              {
+                "label": "Sherman 2009，Clin J Pain",
+                "url": "https://doi.org/10.1097/AJP.0b013e31818b7912"
+              },
+              {
+                "label": "Pach 2018，推拿治療慢性頸痛",
+                "url": "https://doi.org/10.1089/acm.2017.0209"
+              }
+            ]
+          }
+        },
+        {
+          "type": "揉",
+          "video": "videos/placeholder.mp4",
+          "clientPosition": "俯臥",
+          "steps": [
+            "客人俯臥，臉朝下放在臉洞",
+            "以掌根在肩上方及肩胛骨與脊柱之間做環狀揉動",
+            "依上、中、下束分區，從頸根往下揉到胸椎中段"
+          ],
+          "pressureAndDuration": "中等力道，約 3–5 分鐘",
+          "contraindications": [
+            "避免直接重壓脊椎棘突",
+            "骨質疏鬆者降低力道",
+            "皮膚破損、急性發炎或腫脹處避開"
+          ],
+          "evidence": {
+            "level": "低",
+            "summary": "慢性頸痛：整體來看，按摩和安慰劑差不多；但劑量足夠時有幫助——每次 60 分鐘、每週 2–3 次、連續 4 週，疼痛與功能明顯改善，每次 30 分鐘則和沒治療差不多。推拿（3 週 6 次）比等待治療少痛約 2 分（0–10）。效果多半在一個月左右後消退。",
+            "sources": [
+              {
+                "label": "Gross 2024，Cochrane 系統性回顧",
+                "url": "https://doi.org/10.1002/14651858.CD004871.pub5"
+              },
+              {
+                "label": "Sherman 2014，Ann Fam Med",
+                "url": "https://doi.org/10.1370/afm.1602"
+              },
+              {
+                "label": "Sherman 2009，Clin J Pain",
+                "url": "https://doi.org/10.1097/AJP.0b013e31818b7912"
+              },
+              {
+                "label": "Pach 2018，推拿治療慢性頸痛",
+                "url": "https://doi.org/10.1089/acm.2017.0209"
+              }
+            ]
+          }
+        },
+        {
+          "type": "點",
+          "video": "videos/placeholder.mp4",
+          "clientPosition": "俯臥",
+          "steps": [
+            "在肩上方（肩頸交界中點附近）找出壓痛的條索或硬結",
+            "以拇指垂直點按，慢慢加壓到客人可接受的酸脹感",
+            "維持 30–90 秒，感覺放鬆後慢慢放開"
+          ],
+          "pressureAndDuration": "依客人耐受度調整，痛感約 10 分中的 6–7 分以內；每點 30–90 秒",
+          "contraindications": [
+            "點按方向朝下，不要往鎖骨上窩深處壓（臂神經叢與血管所在）",
+            "服用抗凝血藥物、易瘀青者減輕力道",
+            "按壓時若手臂出現麻感立即放開"
+          ],
+          "evidence": {
+            "level": "低",
+            "summary": "按壓上斜方肌的激痛點（缺血性壓迫）可以立即、短期減輕壓痛並增加頸部活動度，但對「疼痛本身」的效果各研究不一致。研究多用：逐漸加壓到可忍受的最大程度，維持 60–90 秒。",
+            "sources": [
+              {
+                "label": "Xu 2023，缺血性壓迫統合分析",
+                "url": "https://doi.org/10.3233/BMR-220045"
+              },
+              {
+                "label": "Cagnie 2015，Am J Phys Med Rehabil",
+                "url": "https://doi.org/10.1097/PHM.0000000000000266"
+              },
+              {
+                "label": "Lu 2022，Chiropr Man Therap",
+                "url": "https://doi.org/10.1186/s12998-022-00441-5"
+              }
+            ]
+          }
+        }
+      ],
+      "stretches": [
+        {
+          "name": "頸部側倒",
+          "video": "videos/placeholder.mp4",
+          "steps": [
+            "坐姿，右手抓住椅子邊緣讓右肩下沉",
+            "頭部慢慢往左側倒，左耳靠向左肩",
+            "左手可輕放在頭的右上方加一點重量，換邊重複"
+          ],
+          "holdSeconds": 30,
+          "reps": 2,
+          "sets": 1,
+          "cautions": [
+            "只加手的重量，不要用力拉頭",
+            "手臂出現麻感或放射痛時停止",
+            "不要聳肩"
+          ],
+          "evidence": {
+            "level": "低",
+            "summary": "頸痛的上班族每天做 2 次頸肩伸展、每週 5 天、連續 4 週，頸痛平均降低約 1.4 分（0–10），每週做 3 次以上的人改善更多（單一試驗）。",
+            "sources": [
+              {
+                "label": "Tunwattanapong 2016，Clin Rehabil",
+                "url": "https://doi.org/10.1177/0269215515575747"
+              }
+            ]
+          }
+        }
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "deltoid",
+      "nameZh": "三角肌",
+      "nameEn": "Deltoid",
+      "region": "肩",
+      "layer": "淺層",
+      "aliases": [
+        "肩膀肌肉",
+        "Delts"
+      ],
+      "meshes": [
+        "Clavicular part of deltoid muscle",
+        "Acromial part of deltoid muscle",
+        "Scapular spinal part of deltoid muscle"
+      ],
+      "origin": "鎖骨外側 1/3（前束）、肩峰（中束）、肩胛棘（後束）",
+      "insertion": "肱骨三角肌粗隆",
+      "action": "肩關節外展（中束為主）；前束屈曲與內旋；後束伸展與外旋",
+      "techniques": [
+        {
+          "type": "拿",
+          "video": "videos/placeholder.mp4",
+          "clientPosition": "坐姿",
+          "steps": [
+            "客人坐姿，手臂放鬆垂放或放在大腿上",
+            "以拇指與其餘四指相對，拿起肩膀外側的三角肌",
+            "提起、揉捏、放下，前、中、後三束各做 5–8 次"
+          ],
+          "pressureAndDuration": "中等力道，約 3 分鐘",
+          "contraindications": [
+            "肩關節急性受傷或脫臼後不做",
+            "肩峰骨頭處不要重捏",
+            "皮膚破損、急性發炎或腫脹處避開"
+          ],
+          "evidence": {
+            "level": "低",
+            "summary": "非特定肩痛：和不治療相比，軟組織按摩短期內可以改善疼痛、功能與舉手角度；但已經在做肩部運動的人，再加按摩沒有額外好處。旋轉肌袖肌腱病變加上徒手治療，疼痛約再降 1 分（0–10）。",
+            "sources": [
+              {
+                "label": "van den Dolder 2014，BJSM 統合分析",
+                "url": "https://doi.org/10.1136/bjsports-2011-090553"
+              },
+              {
+                "label": "van den Dolder 2015，Phys Ther",
+                "url": "https://doi.org/10.2522/ptj.20140350"
+              },
+              {
+                "label": "Desjardins-Charbonneau 2015，JOSPT",
+                "url": "https://doi.org/10.2519/jospt.2015.5455"
+              }
+            ]
+          }
+        },
+        {
+          "type": "揉",
+          "video": "videos/placeholder.mp4",
+          "clientPosition": "坐姿",
+          "steps": [
+            "以掌根包住肩膀外側",
+            "從肩峰下方往三角肌粗隆方向做環狀揉動",
+            "前、中、後三束各揉約 1 分鐘"
+          ],
+          "pressureAndDuration": "中等力道，約 3 分鐘",
+          "contraindications": [
+            "肩峰下有夾擠痛的客人，避免在肩峰正下方重壓",
+            "皮膚破損、急性發炎或腫脹處避開"
+          ],
+          "evidence": {
+            "level": "低",
+            "summary": "非特定肩痛：和不治療相比，軟組織按摩短期內可以改善疼痛、功能與舉手角度；但已經在做肩部運動的人，再加按摩沒有額外好處。旋轉肌袖肌腱病變加上徒手治療，疼痛約再降 1 分（0–10）。",
+            "sources": [
+              {
+                "label": "van den Dolder 2014，BJSM 統合分析",
+                "url": "https://doi.org/10.1136/bjsports-2011-090553"
+              },
+              {
+                "label": "van den Dolder 2015，Phys Ther",
+                "url": "https://doi.org/10.2522/ptj.20140350"
+              },
+              {
+                "label": "Desjardins-Charbonneau 2015，JOSPT",
+                "url": "https://doi.org/10.2519/jospt.2015.5455"
+              }
+            ]
+          }
+        },
+        {
+          "type": "點",
+          "video": "videos/placeholder.mp4",
+          "clientPosition": "坐姿",
+          "steps": [
+            "在三角肌前束、後束找出壓痛點",
+            "以拇指垂直點按，慢慢加壓到酸脹感",
+            "每點維持 30–60 秒，放鬆後放開"
+          ],
+          "pressureAndDuration": "依客人耐受度調整，痛感約 10 分中的 6–7 分以內；每點 30–90 秒",
+          "contraindications": [
+            "肩膀前方的結節間溝（肱二頭肌長頭腱）不要壓得過深",
+            "服用抗凝血藥物、易瘀青者減輕力道",
+            "按壓時若手臂出現麻感立即放開"
+          ],
+          "evidence": {
+            "level": "低",
+            "summary": "非特定肩痛：和不治療相比，軟組織按摩短期內可以改善疼痛、功能與舉手角度；但已經在做肩部運動的人，再加按摩沒有額外好處。旋轉肌袖肌腱病變加上徒手治療，疼痛約再降 1 分（0–10）。",
+            "sources": [
+              {
+                "label": "van den Dolder 2014，BJSM 統合分析",
+                "url": "https://doi.org/10.1136/bjsports-2011-090553"
+              },
+              {
+                "label": "van den Dolder 2015，Phys Ther",
+                "url": "https://doi.org/10.2522/ptj.20140350"
+              },
+              {
+                "label": "Desjardins-Charbonneau 2015，JOSPT",
+                "url": "https://doi.org/10.2519/jospt.2015.5455"
+              }
+            ]
+          }
+        }
+      ],
+      "stretches": [
+        {
+          "name": "手臂交叉拉後肩",
+          "video": "videos/placeholder.mp4",
+          "steps": [
+            "右手伸直橫過胸前",
+            "左手扣住右手肘上方，把手臂往身體拉近",
+            "感覺右肩後側有拉伸感，換邊重複"
+          ],
+          "holdSeconds": 30,
+          "reps": 2,
+          "sets": 1,
+          "cautions": [
+            "拉在手肘上方，不要直接壓肘關節",
+            "肩膀前側有夾擠痛時停止"
+          ],
+          "evidence": {
+            "level": "間接證據",
+            "summary": "有一個試驗讓肩膀內旋受限（後肩緊）的人做 4 週交叉拉肩，內旋角度增加明顯多於不做的人，推論到一般人放鬆後肩；但受試者沒有肩痛，人數也少。ACSM 立場聲明建議每個伸展動作累計約 60 秒，本動作 30 秒 × 2 次符合。",
+            "sources": [
+              {
+                "label": "McClure 2007，JOSPT",
+                "url": "https://doi.org/10.2519/jospt.2007.2337"
+              },
+              {
+                "label": "Garber 2011，ACSM 立場聲明",
+                "url": "https://doi.org/10.1249/MSS.0b013e318213fefb"
+              }
+            ]
+          }
+        },
+        {
+          "name": "背後交握拉前肩",
+          "video": "videos/placeholder.mp4",
+          "steps": [
+            "站姿，雙手在背後交握",
+            "手臂伸直，慢慢往後、往上抬",
+            "挺胸、肩胛往後收，感覺肩膀前側有拉伸感"
+          ],
+          "holdSeconds": 20,
+          "reps": 3,
+          "sets": 1,
+          "cautions": [
+            "不要彎腰往前代償",
+            "肩關節曾脫臼者先確認醫囑"
+          ],
+          "evidence": {
+            "level": "間接證據",
+            "summary": "沒有找到這個伸展的專門研究。有一個試驗讓圓肩的學生做胸小肌伸展（原研究對象是胸小肌，推論到同樣把肩膀往後打開的本動作），5 次後肩胛位置改善多於不做的人；ACSM 立場聲明建議每個伸展動作累計約 60 秒，本動作 20 秒 × 3 次符合。",
+            "sources": [
+              {
+                "label": "Fani 2020，J Bodyw Mov Ther",
+                "url": "https://doi.org/10.1016/j.jbmt.2020.07.021"
+              },
+              {
+                "label": "Garber 2011，ACSM 立場聲明",
+                "url": "https://doi.org/10.1249/MSS.0b013e318213fefb"
+              }
+            ]
+          }
+        }
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "erector-spinae",
+      "nameZh": "豎脊肌",
+      "nameEn": "Erector spinae",
+      "region": "背",
+      "layer": "深層",
+      "aliases": [
+        "豎棘肌",
+        "骶棘肌",
+        "脊柱兩側肌肉"
+      ],
+      "meshes": [
+        "Iliocostalis lumborum muscle",
+        "Iliocostalis thoracis muscle",
+        "Iliocostalis colli muscle",
+        "Longissimus thoracis muscle",
+        "Longissimus colli muscle",
+        "Longissimus capitis muscle",
+        "Spinalis thoracis muscle",
+        "Spinalis colli muscle",
+        "Spinalis capitis muscle"
+      ],
+      "origin": "薦骨背面、髂嵴後部、腰椎棘突與胸腰筋膜",
+      "insertion": "肋骨角、胸椎與頸椎的橫突與棘突、顳骨乳突",
+      "action": "雙側收縮：脊柱伸展；單側收縮：脊柱向同側側屈；維持站姿與坐姿",
+      "techniques": [
+        {
+          "type": "推",
+          "video": "videos/placeholder.mp4",
+          "clientPosition": "俯臥",
+          "steps": [
+            "客人俯臥，在脊柱兩側塗少量按摩油",
+            "雙手掌根放在脊柱兩側的肌肉上，從上背往下推到薦骨",
+            "每趟推完回到上方，重複 5–6 趟，逐步加深"
+          ],
+          "pressureAndDuration": "中等力道，約 3–5 分鐘",
+          "contraindications": [
+            "掌根放在棘突兩側的肌肉上，不要壓在棘突上",
+            "椎間盤突出急性期、腰椎骨折或術後不做",
+            "骨質疏鬆者降低力道"
+          ],
+          "evidence": {
+            "level": "低",
+            "summary": "亞急性、慢性下背痛：按摩比不治療能短期減輕疼痛、改善功能，長期效果不明。美國內科醫師學會建議急性、亞急性下背痛先用熱敷、按摩等非藥物方法；英國 NICE 指引則提醒按摩要搭配運動。放鬆式按摩（揉、推、輕撫）和深層的「結構式」手法效果差不多；推拿的小型研究也顯示有止痛效果。",
+            "sources": [
+              {
+                "label": "Furlan 2015，Cochrane 系統性回顧",
+                "url": "https://doi.org/10.1002/14651858.CD001929.pub3"
+              },
+              {
+                "label": "Qaseem 2017，美國內科醫師學會臨床指引",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/28192789/"
+              },
+              {
+                "label": "NICE NG59 下背痛指引",
+                "url": "https://www.nice.org.uk/guidance/ng59/chapter/Recommendations"
+              },
+              {
+                "label": "Cherkin 2011，Ann Intern Med",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/21727288/"
+              },
+              {
+                "label": "Yang 2023，推拿治療慢性下背痛統合分析",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/36862888/"
+              }
+            ]
+          }
+        },
+        {
+          "type": "揉",
+          "video": "videos/placeholder.mp4",
+          "clientPosition": "俯臥",
+          "steps": [
+            "以掌根或前臂在脊柱兩側的肌肉上做環狀揉動",
+            "由上背往下分段操作，腰段可多花一些時間",
+            "遇到較緊的區段時放慢，多揉幾圈"
+          ],
+          "pressureAndDuration": "中等力道，約 3–5 分鐘",
+          "contraindications": [
+            "避免直接壓棘突",
+            "腰痛伴隨下肢麻木或無力者，先建議就醫評估",
+            "皮膚破損、急性發炎或腫脹處避開"
+          ],
+          "evidence": {
+            "level": "低",
+            "summary": "亞急性、慢性下背痛：按摩比不治療能短期減輕疼痛、改善功能，長期效果不明。美國內科醫師學會建議急性、亞急性下背痛先用熱敷、按摩等非藥物方法；英國 NICE 指引則提醒按摩要搭配運動。放鬆式按摩（揉、推、輕撫）和深層的「結構式」手法效果差不多；推拿的小型研究也顯示有止痛效果。",
+            "sources": [
+              {
+                "label": "Furlan 2015，Cochrane 系統性回顧",
+                "url": "https://doi.org/10.1002/14651858.CD001929.pub3"
+              },
+              {
+                "label": "Qaseem 2017，美國內科醫師學會臨床指引",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/28192789/"
+              },
+              {
+                "label": "NICE NG59 下背痛指引",
+                "url": "https://www.nice.org.uk/guidance/ng59/chapter/Recommendations"
+              },
+              {
+                "label": "Cherkin 2011，Ann Intern Med",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/21727288/"
+              },
+              {
+                "label": "Yang 2023，推拿治療慢性下背痛統合分析",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/36862888/"
+              }
+            ]
+          }
+        },
+        {
+          "type": "點",
+          "video": "videos/placeholder.mp4",
+          "clientPosition": "俯臥",
+          "steps": [
+            "在腰段脊柱旁約兩指寬處，沿肌肉找出壓痛點",
+            "以拇指垂直點按，慢慢加壓到酸脹感",
+            "每點維持 30–60 秒，感覺放鬆後放開"
+          ],
+          "pressureAndDuration": "依客人耐受度調整，痛感約 10 分中的 6–7 分以內；每點 30–90 秒",
+          "contraindications": [
+            "胸段點按時不要在肋骨上壓得過深",
+            "服用抗凝血藥物、易瘀青者減輕力道",
+            "腰椎骨折、術後或有腫瘤病史者不做"
+          ],
+          "evidence": {
+            "level": "低",
+            "summary": "急性下背痛的小型試驗中，按壓激痛點比按壓非激痛點或輕撫更能減痛、增加腰部活動度。指壓的統合分析也發現（常用委中、腎俞、大腸俞與壓痛點，每天一次、2–4 週），止痛效果優於一般物理治療。",
+            "sources": [
+              {
+                "label": "Takamoto 2015，Eur J Pain",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/25808188/"
+              },
+              {
+                "label": "Li 2021，指壓治療下背痛統合分析",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/33708260/"
+              },
+              {
+                "label": "Hsieh 2006，BMJ",
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1410852/"
+              }
+            ]
+          }
+        }
+      ],
+      "stretches": [
+        {
+          "name": "抱膝捲腹",
+          "video": "videos/placeholder.mp4",
+          "steps": [
+            "仰臥，雙膝彎曲抱向胸前",
+            "讓下背貼地，輕輕把膝蓋拉近胸口，尾椎稍微離地",
+            "感覺下背有拉伸感，保持自然呼吸"
+          ],
+          "holdSeconds": 30,
+          "reps": 3,
+          "sets": 1,
+          "cautions": [
+            "動作要慢，不要彈震",
+            "椎間盤突出者若症狀加重立即停止",
+            "頭留在地上，頸部放鬆"
+          ],
+          "evidence": {
+            "level": "間接證據",
+            "summary": "有一個試驗讓慢性下背痛患者每天做包含抱膝到胸的屈曲運動，1 年後平均疼痛約由 6 分降到 3.8 分（0–10），但做後仰（伸展）運動的組別降得更多；原研究是整套屈曲運動，推論到本動作。",
+            "sources": [
+              {
+                "label": "Park 2024，Sci Rep",
+                "url": "https://doi.org/10.1038/s41598-024-51769-2"
+              }
+            ]
+          }
+        },
+        {
+          "name": "貓背伸展",
+          "video": "videos/placeholder.mp4",
+          "steps": [
+            "四足跪姿，雙手在肩膀正下方，膝蓋在髖部正下方",
+            "吐氣時背部往上拱起、低頭、收尾椎",
+            "吸氣回到平背，重複"
+          ],
+          "holdSeconds": 5,
+          "reps": 10,
+          "sets": 1,
+          "cautions": [
+            "在不痛的範圍內進行",
+            "手腕不適者可改用拳頭撐地"
+          ],
+          "evidence": {
+            "level": "間接證據",
+            "summary": "沒有找到這個動作的專門研究。慢性下背痛的系統性回顧（原研究包含各種運動，推論到本動作）發現，運動比不治療短期多減少約 15 分疼痛（0–100），證據等級中等，但對日常功能的改善不大。",
+            "sources": [
+              {
+                "label": "Hayden 2021，Cochrane 系統性回顧",
+                "url": "https://doi.org/10.1002/14651858.CD009790.pub2"
+              }
+            ]
+          }
+        }
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "latissimus-dorsi",
+      "nameZh": "闊背肌",
+      "nameEn": "Latissimus dorsi",
+      "region": "背",
+      "layer": "淺層",
+      "aliases": [
+        "背闊肌",
+        "Lats"
+      ],
+      "meshes": [
+        "Latissimus dorsi muscle"
+      ],
+      "origin": "T7–T12 棘突、胸腰筋膜、髂嵴後部、下方 3–4 肋骨、肩胛骨下角",
+      "insertion": "肱骨結節間溝底部",
+      "action": "肩關節伸展、內收與內旋；引體向上與划船的主要肌肉；協助用力吸氣與咳嗽",
+      "techniques": [
+        {
+          "type": "推",
+          "video": "videos/placeholder.mp4",
+          "clientPosition": "俯臥",
+          "steps": [
+            "客人俯臥，手臂放在身體兩側",
+            "以掌根或前臂從髂嵴上方往腋下方向斜推",
+            "沿背部外側分 2–3 條推線，每條 3–5 次"
+          ],
+          "pressureAndDuration": "中等力道，約 3–5 分鐘",
+          "contraindications": [
+            "經過肋骨時力道減輕",
+            "骨質疏鬆、肋骨曾骨折者降低力道",
+            "皮膚破損、急性發炎或腫脹處避開"
+          ],
+          "evidence": {
+            "level": "間接證據",
+            "summary": "沒有找到針對闊背肌的按摩研究。一般按摩研究（原研究對象是運動後痠痛的肌肉與下背痛患者，推論到闊背肌）顯示，運動後按摩可以減輕之後 1–3 天的痠痛，按摩也能短期改善下背痛的活動功能，但試驗品質偏低。",
+            "sources": [
+              {
+                "label": "Guo 2017，運動後痠痛統合分析",
+                "url": "https://doi.org/10.3389/fphys.2017.00747"
+              },
+              {
+                "label": "Bervoets 2015，J Physiother 系統性回顧",
+                "url": "https://doi.org/10.1016/j.jphys.2015.05.018"
+              }
+            ]
+          }
+        },
+        {
+          "type": "拿",
+          "video": "videos/placeholder.mp4",
+          "clientPosition": "側臥",
+          "steps": [
+            "客人側臥，要處理的一側在上，上方手臂舉過頭",
+            "以拇指與其餘四指相對，拿起腋後皺褶處的闊背肌",
+            "提起、揉捏、放下，從腋下往下移動到肋骨下段，來回 3 趟"
+          ],
+          "pressureAndDuration": "中等力道，約 3 分鐘",
+          "contraindications": [
+            "四指不要深入腋窩深處（淋巴與神經血管所在）",
+            "肩關節急性受傷者不做舉手姿勢",
+            "皮膚破損、急性發炎或腫脹處避開"
+          ],
+          "evidence": {
+            "level": "間接證據",
+            "summary": "沒有找到針對闊背肌的按摩研究。一般按摩研究（原研究對象是運動後痠痛的肌肉與下背痛患者，推論到闊背肌）顯示，運動後按摩可以減輕之後 1–3 天的痠痛，按摩也能短期改善下背痛的活動功能，但試驗品質偏低。",
+            "sources": [
+              {
+                "label": "Guo 2017，運動後痠痛統合分析",
+                "url": "https://doi.org/10.3389/fphys.2017.00747"
+              },
+              {
+                "label": "Bervoets 2015，J Physiother 系統性回顧",
+                "url": "https://doi.org/10.1016/j.jphys.2015.05.018"
+              }
+            ]
+          }
+        }
+      ],
+      "stretches": [
+        {
+          "name": "跪姿側伸",
+          "video": "videos/placeholder.mp4",
+          "steps": [
+            "跪坐，雙手往前伸直貼地，臀部坐向腳跟",
+            "雙手一起往左側移動",
+            "感覺右側背部到腋下有拉伸感，換邊重複"
+          ],
+          "holdSeconds": 30,
+          "reps": 2,
+          "sets": 1,
+          "cautions": [
+            "膝蓋不適時可在膝下墊毛巾",
+            "肩膀前側有夾擠痛時手不要伸那麼遠"
+          ],
+          "evidence": {
+            "level": "間接證據",
+            "summary": "沒有找到這個伸展的專門研究。通用的伸展劑量研究（原研究對象是大腿後側）顯示每次停 30 秒、連續數週就能增加柔軟度，推論到闊背肌；ACSM 立場聲明也建議每個伸展動作累計約 60 秒、每週至少 2 天。本動作 30 秒 × 2 次符合這個總量。",
+            "sources": [
+              {
+                "label": "Bandy 1997，Phys Ther",
+                "url": "https://doi.org/10.1093/ptj/77.10.1090"
+              },
+              {
+                "label": "Garber 2011，ACSM 立場聲明",
+                "url": "https://doi.org/10.1249/MSS.0b013e318213fefb"
+              }
+            ]
+          }
+        }
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "quadratus-lumborum",
+      "nameZh": "腰方肌",
+      "nameEn": "Quadratus lumborum",
+      "region": "腰臀",
+      "layer": "深層",
+      "aliases": [
+        "QL"
+      ],
+      "meshes": [
+        "Quadratus lumborum muscle"
+      ],
+      "origin": "髂嵴後部與髂腰韌帶",
+      "insertion": "第 12 肋下緣、L1–L4 橫突",
+      "action": "腰椎向同側側屈；雙側收縮時腰椎伸展；固定第 12 肋協助吸氣；上提同側骨盆",
+      "techniques": [
+        {
+          "type": "按",
+          "video": "videos/placeholder.mp4",
+          "clientPosition": "側臥",
+          "steps": [
+            "客人側臥，要處理的一側在上，上方手臂舉過頭，讓肋骨與骨盆的距離拉開",
+            "在第 12 肋與髂嵴之間、豎脊肌外側找到腰方肌",
+            "以拇指或掌根朝脊柱方向（往內）按壓，維持 20–30 秒後放開，沿肌肉上下移動"
+          ],
+          "pressureAndDuration": "中等力道，約 3–5 分鐘",
+          "contraindications": [
+            "按壓方向朝內朝脊柱，不要從側面往腹腔深壓（避開腎臟）",
+            "第 12 肋是浮肋，不要直接重壓肋骨末端",
+            "腰椎骨折、術後或腎臟疾病者不做"
+          ],
+          "evidence": {
+            "level": "很低",
+            "summary": "沒有針對腰方肌的專門研究，屬於下背痛按摩的一部分；下背痛按摩與激痛點按壓的證據都只有短期效果。",
+            "sources": [
+              {
+                "label": "Furlan 2015，Cochrane 系統性回顧",
+                "url": "https://doi.org/10.1002/14651858.CD001929.pub3"
+              },
+              {
+                "label": "Takamoto 2015，Eur J Pain",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/25808188/"
+              }
+            ]
+          }
+        },
+        {
+          "type": "揉",
+          "video": "videos/placeholder.mp4",
+          "clientPosition": "俯臥",
+          "steps": [
+            "客人俯臥，在髂嵴上緣與第 12 肋之間、豎脊肌外側找到肌肉",
+            "以掌根往內朝脊柱方向做環狀揉動",
+            "由髂嵴往上揉到肋骨下緣，來回 3–4 趟"
+          ],
+          "pressureAndDuration": "中等力道，約 3 分鐘",
+          "contraindications": [
+            "力道朝內朝脊柱，避免往腹側深壓",
+            "腰痛伴隨下肢麻木或無力者，先建議就醫評估",
+            "皮膚破損、急性發炎或腫脹處避開"
+          ],
+          "evidence": {
+            "level": "很低",
+            "summary": "沒有針對腰方肌的專門研究，屬於下背痛按摩的一部分；下背痛按摩與激痛點按壓的證據都只有短期效果。",
+            "sources": [
+              {
+                "label": "Furlan 2015，Cochrane 系統性回顧",
+                "url": "https://doi.org/10.1002/14651858.CD001929.pub3"
+              },
+              {
+                "label": "Takamoto 2015，Eur J Pain",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/25808188/"
+              }
+            ]
+          }
+        }
+      ],
+      "stretches": [
+        {
+          "name": "站姿側彎",
+          "video": "videos/placeholder.mp4",
+          "steps": [
+            "站姿，雙腳與肩同寬，右手舉高過頭",
+            "身體慢慢往左側彎，右手跟著往左上方延伸",
+            "感覺右側腰部有拉伸感，換邊重複"
+          ],
+          "holdSeconds": 30,
+          "reps": 2,
+          "sets": 1,
+          "cautions": [
+            "身體不要往前或往後倒",
+            "在不痛的範圍內側彎",
+            "不要憋氣"
+          ],
+          "evidence": {
+            "level": "間接證據",
+            "summary": "沒有找到單獨伸展腰方肌的研究。原研究對象是各種運動治療慢性下背痛（整體短期減痛約 15 分，0–100）與靜態伸展劑量的統合分析，推論到站姿側彎：每週做至少 5 天、累積至少 5 分鐘較能增加活動度。",
+            "sources": [
+              {
+                "label": "Hayden 2021，Cochrane 系統性回顧",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/34580864/"
+              },
+              {
+                "label": "Thomas 2018，Int J Sports Med 統合分析",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/29506306/"
+              }
+            ]
+          }
+        }
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "gluteus-maximus",
+      "nameZh": "臀大肌",
+      "nameEn": "Gluteus maximus",
+      "region": "腰臀",
+      "layer": "淺層",
+      "aliases": [
+        "大臀肌",
+        "臀部肌肉",
+        "Glute max"
+      ],
+      "meshes": [
+        "Gluteus maximus muscle"
+      ],
+      "origin": "髂骨後外側面（臀後線後方）、薦骨與尾骨背面、薦結節韌帶",
+      "insertion": "股骨臀肌粗隆、髂脛束",
+      "action": "髖關節伸展與外旋；上部纖維協助外展；從坐姿站起、爬樓梯的主要肌肉",
+      "techniques": [
+        {
+          "type": "揉",
+          "video": "videos/placeholder.mp4",
+          "clientPosition": "俯臥",
+          "steps": [
+            "客人俯臥，可在腳踝下墊小枕",
+            "以掌根或前臂在整個臀部做大範圍環狀揉動",
+            "由薦骨外側往股骨大轉子方向，分區揉 3–4 趟"
+          ],
+          "pressureAndDuration": "中等到較深的力道，約 3–5 分鐘",
+          "contraindications": [
+            "避免直接重壓尾骨與薦骨",
+            "髖關節置換術後先確認醫囑",
+            "皮膚破損、急性發炎或腫脹處避開"
+          ],
+          "evidence": {
+            "level": "很低",
+            "summary": "沒有針對臀部本身的獨立研究。下背痛的按摩試驗通常包含臀部（例如每週一次、共 10 次的放鬆按摩，背與臀部各花 7–20 分鐘），效果是短期的。",
+            "sources": [
+              {
+                "label": "Cherkin 2011，Ann Intern Med",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/21727288/"
+              }
+            ]
+          }
+        },
+        {
+          "type": "點",
+          "video": "videos/placeholder.mp4",
+          "clientPosition": "俯臥",
+          "steps": [
+            "沿薦骨外緣到大轉子之間觸診，找出壓痛的硬結",
+            "以拇指或肘尖垂直點按，慢慢加壓到酸脹感",
+            "每點維持 30–90 秒，放鬆後放開"
+          ],
+          "pressureAndDuration": "依客人耐受度調整，痛感約 10 分中的 6–7 分以內；每點 30–90 秒",
+          "contraindications": [
+            "坐骨神經從臀部中下方深處穿出，若出現沿腿往下的麻電感立即減輕或移開",
+            "服用抗凝血藥物、易瘀青者減輕力道",
+            "骨質疏鬆者避免使用肘尖"
+          ],
+          "evidence": {
+            "level": "很低",
+            "summary": "沒有針對臀部本身的獨立研究。下背痛的按摩試驗通常包含臀部（例如每週一次、共 10 次的放鬆按摩，背與臀部各花 7–20 分鐘），效果是短期的。",
+            "sources": [
+              {
+                "label": "Cherkin 2011，Ann Intern Med",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/21727288/"
+              }
+            ]
+          }
+        },
+        {
+          "type": "拍",
+          "video": "videos/placeholder.mp4",
+          "clientPosition": "俯臥",
+          "steps": [
+            "雙手微彎成空心掌",
+            "以手腕帶動，在臀部交替輕快拍打",
+            "由上到下覆蓋整個臀部，作為收尾"
+          ],
+          "pressureAndDuration": "輕快有彈性，約 1 分鐘",
+          "contraindications": [
+            "不要拍在尾骨與薦骨上",
+            "服用抗凝血藥物、易瘀青者減輕力道",
+            "皮膚破損、急性發炎或腫脹處避開"
+          ],
+          "evidence": {
+            "level": "間接證據",
+            "summary": "沒有找到單獨拍打臀部的研究。原研究對象是小腿：3 分鐘拍打或揉捏後腳踝活動角度增加、跳躍力量不變；30 秒拍打能短暫降低脊髓反射興奮性（肌肉較放鬆）。推論到臀部拍打，研究都很小且只看立即效果。",
+            "sources": [
+              {
+                "label": "McKechnie 2007，J Sports Sci Med",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/24149484/"
+              },
+              {
+                "label": "Behm 2013，J Electromyogr Kinesiol",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/23770003/"
+              }
+            ]
+          }
+        }
+      ],
+      "stretches": [
+        {
+          "name": "仰臥抱膝拉臀",
+          "video": "videos/placeholder.mp4",
+          "steps": [
+            "仰臥，右膝彎曲，雙手抱住右膝",
+            "把右膝往左肩方向拉近",
+            "感覺右側臀部有拉伸感，換邊重複"
+          ],
+          "holdSeconds": 30,
+          "reps": 2,
+          "sets": 1,
+          "cautions": [
+            "另一腳可彎曲踩地，下背保持貼地",
+            "髖關節前側有夾擠痛時減少角度",
+            "髖關節置換術後先確認醫囑"
+          ],
+          "evidence": {
+            "level": "間接證據",
+            "summary": "沒有找到單獨伸展臀大肌的研究。原研究對象是膕旁肌與其他肌肉的靜態伸展，推論到臀大肌：每次停 30 秒就能增加柔軟度，延長到 60 秒沒有更多好處；每週做至少 5 天效果較明顯。",
+            "sources": [
+              {
+                "label": "Bandy 1997，Phys Ther",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/9327823/"
+              },
+              {
+                "label": "Thomas 2018，Int J Sports Med 統合分析",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/29506306/"
+              }
+            ]
+          }
+        }
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "gluteus-medius",
+      "nameZh": "臀中肌",
+      "nameEn": "Gluteus medius",
+      "region": "腰臀",
+      "layer": "淺層",
+      "aliases": [
+        "Glute med"
+      ],
+      "meshes": [
+        "Gluteus medius muscle"
+      ],
+      "origin": "髂骨外側面（臀前線與臀後線之間）",
+      "insertion": "股骨大轉子外側面",
+      "action": "髖關節外展；前部纖維內旋、後部纖維外旋；單腳站立與走路時穩定骨盆",
+      "techniques": [
+        {
+          "type": "按",
+          "video": "videos/placeholder.mp4",
+          "clientPosition": "側臥",
+          "steps": [
+            "客人側臥，要處理的一側在上，下方腳伸直，上方膝蓋彎曲放在枕頭上",
+            "在髂嵴下方與大轉子之間找到臀中肌",
+            "以拇指或掌根垂直按壓，維持 20–30 秒，沿髂嵴下緣逐點移動"
+          ],
+          "pressureAndDuration": "中等力道，約 3 分鐘",
+          "contraindications": [
+            "不要直接壓在大轉子的骨頭上（常有滑囊）",
+            "髖關節置換術後先確認醫囑",
+            "皮膚破損、急性發炎或腫脹處避開"
+          ],
+          "evidence": {
+            "level": "低",
+            "summary": "非特定下背痛：俯臥，拇指按在臀中肌後側最痛的激痛點（多在骨盆上緣下方、靠近薦髂關節），加壓到「壓感變成痛感」，維持 90 秒、最多 3 次，治療後立即減痛；但效果短，48 小時後乾針比較好（單一試驗）。",
+            "sources": [
+              {
+                "label": "Álvarez 2022，IJERPH",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/36231767/"
+              }
+            ]
+          }
+        },
+        {
+          "type": "揉",
+          "video": "videos/placeholder.mp4",
+          "clientPosition": "側臥",
+          "steps": [
+            "同樣側臥姿勢",
+            "以掌根或前臂在髂嵴下方做環狀揉動",
+            "由前往後覆蓋整片肌肉，來回 3–4 趟"
+          ],
+          "pressureAndDuration": "中等力道，約 3 分鐘",
+          "contraindications": [
+            "經過大轉子時減輕力道",
+            "骨質疏鬆者降低力道",
+            "皮膚破損、急性發炎或腫脹處避開"
+          ],
+          "evidence": {
+            "level": "很低",
+            "summary": "沒有針對臀部本身的獨立研究。下背痛的按摩試驗通常包含臀部（例如每週一次、共 10 次的放鬆按摩，背與臀部各花 7–20 分鐘），效果是短期的。",
+            "sources": [
+              {
+                "label": "Cherkin 2011，Ann Intern Med",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/21727288/"
+              }
+            ]
+          }
+        }
+      ],
+      "stretches": [
+        {
+          "name": "靠牆交叉推髖",
+          "video": "videos/placeholder.mp4",
+          "steps": [
+            "右側靠牆站，右手扶牆",
+            "右腳交叉到左腳後方",
+            "髖部慢慢往牆的方向推，感覺右側髖部外側有拉伸感，換邊重複"
+          ],
+          "holdSeconds": 30,
+          "reps": 2,
+          "sets": 1,
+          "cautions": [
+            "上半身保持直立，不要彎腰",
+            "平衡不佳者扶穩再做",
+            "髖部外側出現刺痛時停止"
+          ],
+          "evidence": {
+            "level": "間接證據",
+            "summary": "沒有找到單獨伸展臀中肌的研究。原研究對象是長跑選手的站姿髂脛束伸展（5 人的生物力學研究）：三種版本都能拉長髖部外側的髂脛束，加上雙手舉高過頭的效果最大；推論到同在髖部外側的臀中肌。",
+            "sources": [
+              {
+                "label": "Fredericson 2002，Arch Phys Med Rehabil",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/11994795/"
+              }
+            ]
+          }
+        }
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "piriformis",
+      "nameZh": "梨狀肌",
+      "nameEn": "Piriformis",
+      "region": "腰臀",
+      "layer": "深層",
+      "aliases": [],
+      "meshes": [
+        "Piriformis muscle"
+      ],
+      "origin": "薦骨前面（S2–S4）",
+      "insertion": "股骨大轉子上緣",
+      "action": "髖關節外旋；髖屈曲超過 90 度時協助外展與內旋",
+      "techniques": [
+        {
+          "type": "點",
+          "video": "videos/placeholder.mp4",
+          "clientPosition": "俯臥",
+          "steps": [
+            "在薦骨外緣中段與大轉子上緣之間連一條線，梨狀肌大致位於這條線上",
+            "以拇指或肘尖沿此線垂直點按，慢慢加壓到酸脹感",
+            "每點維持 30–60 秒，放鬆後放開"
+          ],
+          "pressureAndDuration": "依客人耐受度調整，痛感約 10 分中的 6–7 分以內；每點 30–90 秒",
+          "contraindications": [
+            "坐骨神經通常從梨狀肌下方穿出，若出現沿腿往下的麻電感立即減輕或移開",
+            "服用抗凝血藥物、易瘀青者減輕力道",
+            "骨質疏鬆者避免使用肘尖"
+          ],
+          "evidence": {
+            "level": "間接證據",
+            "summary": "沒有找到單獨點按梨狀肌的研究。梨狀肌症候群的系統性回顧發現，肌筋膜放鬆等徒手治療搭配肌力訓練比單做伸展有效，但研究小、偏誤高；激痛點按壓的證據來自頸痛（立即與短期減痛、增加活動度），推論到梨狀肌點按。出現往腳放射的麻痛時應轉介就醫。",
+            "sources": [
+              {
+                "label": "Aali 2026，Arch Orthop Trauma Surg 系統性回顧",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/43079113/"
+              },
+              {
+                "label": "Xu 2023，缺血性壓迫統合分析",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/36872769/"
+              }
+            ]
+          }
+        },
+        {
+          "type": "揉",
+          "video": "videos/placeholder.mp4",
+          "clientPosition": "俯臥",
+          "steps": [
+            "客人俯臥，屈膝 90 度",
+            "一手扶住小腿慢慢往外側倒（讓髖關節內旋），使梨狀肌稍微拉長",
+            "另一手以掌根在薦骨外緣到大轉子之間做深層環狀揉動"
+          ],
+          "pressureAndDuration": "中等到較深的力道，約 3 分鐘",
+          "contraindications": [
+            "小腿外倒的角度以客人不痛為準",
+            "膝關節不適者不用屈膝姿勢",
+            "髖關節置換術後先確認醫囑"
+          ],
+          "evidence": {
+            "level": "間接證據",
+            "summary": "沒有找到單獨揉梨狀肌的研究。原研究對象是梨狀肌症候群患者：系統性回顧發現肌筋膜放鬆、肌肉能量技術等徒手治療納入多元復健時，比單做伸展改善疼痛與功能更多，但研究小、偏誤高；推論到梨狀肌的深層揉法。",
+            "sources": [
+              {
+                "label": "Aali 2026，Arch Orthop Trauma Surg 系統性回顧",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/43079113/"
+              }
+            ]
+          }
+        }
+      ],
+      "stretches": [
+        {
+          "name": "仰臥 4 字拉伸",
+          "video": "videos/placeholder.mp4",
+          "steps": [
+            "仰臥，雙膝彎曲踩地",
+            "把右腳踝放到左膝上，擺成 4 字形",
+            "雙手抱住左大腿後側往胸口拉，感覺右臀深處有拉伸感，換邊重複"
+          ],
+          "holdSeconds": 30,
+          "reps": 2,
+          "sets": 1,
+          "cautions": [
+            "頭與下背保持貼地",
+            "膝蓋內側不適時減少角度",
+            "出現沿腿往下的麻感時停止"
+          ],
+          "evidence": {
+            "level": "很低",
+            "summary": "梨狀肌症候群的研究中，伸展單獨做的效果不如搭配肌力訓練或其他治療，研究少、品質低且缺長期追蹤。建模研究顯示這類髖彎加外轉的姿勢能把梨狀肌拉長約 12%，大腿再拉近胸口拉得更多。有往腳放射的麻痛時應轉介就醫。",
+            "sources": [
+              {
+                "label": "Aali 2026，Eur J Transl Myol 系統性回顧",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/42955058/"
+              },
+              {
+                "label": "Gulledge 2014，Med Eng Phys",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/24262799/"
+              }
+            ]
+          }
+        }
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "hamstrings",
+      "nameZh": "膕旁肌",
+      "nameEn": "Hamstrings",
+      "region": "腿",
+      "layer": "淺層",
+      "aliases": [
+        "大腿後側肌群",
+        "腿後肌",
+        "後大腿"
+      ],
+      "meshes": [
+        "Long head of biceps femoris",
+        "Short head of biceps femoris",
+        "Semitendinosus muscle",
+        "Semimembranosus muscle"
+      ],
+      "origin": "坐骨粗隆（股二頭肌短頭：股骨粗線）",
+      "insertion": "股二頭肌：腓骨頭；半腱肌：脛骨內側上段（鵝足）；半膜肌：脛骨內髁後面",
+      "action": "膝關節屈曲；髖關節伸展（股二頭肌短頭除外）",
+      "techniques": [
+        {
+          "type": "推",
+          "video": "videos/placeholder.mp4",
+          "clientPosition": "俯臥",
+          "steps": [
+            "客人俯臥，在腳踝下墊小枕讓膝蓋微彎",
+            "以掌根或前臂從膝窩上方往坐骨方向推",
+            "分內、中、外三條推線，每條 3–5 次"
+          ],
+          "pressureAndDuration": "中等到較深的力道，約 3–5 分鐘",
+          "contraindications": [
+            "避開膝窩（膕窩），有血管與神經通過",
+            "靜脈曲張處避開",
+            "服用抗凝血藥物、易瘀青者減輕力道"
+          ],
+          "evidence": {
+            "level": "低",
+            "summary": "運動後 6–30 分鐘的按摩（瑞典式或推拿）能減輕 24–72 小時的延遲性肌肉痠痛與疲勞感，在各種恢復方法中效果最大；但不會提升衝刺、跳躍、力量等運動表現。部分效果可能來自安慰劑。",
+            "sources": [
+              {
+                "label": "Guo 2017，Front Physiol 統合分析",
+                "url": "https://doi.org/10.3389/fphys.2017.00747"
+              },
+              {
+                "label": "Dupuy 2018，Front Physiol 統合分析",
+                "url": "https://doi.org/10.3389/fphys.2018.00403"
+              },
+              {
+                "label": "Davis 2020，BMJ Open Sport Exerc Med 統合分析",
+                "url": "https://doi.org/10.1136/bmjsem-2019-000614"
+              }
+            ]
+          }
+        },
+        {
+          "type": "拿",
+          "video": "videos/placeholder.mp4",
+          "clientPosition": "俯臥",
+          "steps": [
+            "雙手拇指與其餘四指相對，拿起大腿後側肌群",
+            "提起、揉捏、放下，從坐骨下方往膝蓋方向移動",
+            "來回 3 趟"
+          ],
+          "pressureAndDuration": "中等力道，約 3 分鐘",
+          "contraindications": [
+            "避開膝窩",
+            "肌肉拉傷急性期不做",
+            "皮膚破損、急性發炎或腫脹處避開"
+          ],
+          "evidence": {
+            "level": "低",
+            "summary": "運動後 6–30 分鐘的按摩（瑞典式或推拿）能減輕 24–72 小時的延遲性肌肉痠痛與疲勞感，在各種恢復方法中效果最大；但不會提升衝刺、跳躍、力量等運動表現。部分效果可能來自安慰劑。",
+            "sources": [
+              {
+                "label": "Guo 2017，Front Physiol 統合分析",
+                "url": "https://doi.org/10.3389/fphys.2017.00747"
+              },
+              {
+                "label": "Dupuy 2018，Front Physiol 統合分析",
+                "url": "https://doi.org/10.3389/fphys.2018.00403"
+              },
+              {
+                "label": "Davis 2020，BMJ Open Sport Exerc Med 統合分析",
+                "url": "https://doi.org/10.1136/bmjsem-2019-000614"
+              }
+            ]
+          }
+        },
+        {
+          "type": "拍",
+          "video": "videos/placeholder.mp4",
+          "clientPosition": "俯臥",
+          "steps": [
+            "雙手微彎成空心掌",
+            "從大腿上段到膝蓋上方交替輕快拍打",
+            "作為收尾，來回 2–3 趟"
+          ],
+          "pressureAndDuration": "輕快有彈性，約 1 分鐘",
+          "contraindications": [
+            "不要拍膝窩",
+            "靜脈曲張處避開",
+            "服用抗凝血藥物、易瘀青者減輕力道"
+          ],
+          "evidence": {
+            "level": "間接證據",
+            "summary": "沒有找到單獨拍打大腿後側的研究。原研究對象是小腿：3 分鐘拍打或揉捏後腳踝活動角度增加、跳躍力量不變；30 秒拍打能短暫降低脊髓反射興奮性。推論到大腿後側拍打，研究都很小且只看立即效果。",
+            "sources": [
+              {
+                "label": "McKechnie 2007，J Sports Sci Med",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/24149484/"
+              },
+              {
+                "label": "Behm 2013，J Electromyogr Kinesiol",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/23770003/"
+              }
+            ]
+          }
+        }
+      ],
+      "stretches": [
+        {
+          "name": "仰臥毛巾拉腿",
+          "video": "videos/placeholder.mp4",
+          "steps": [
+            "仰臥，毛巾套在右腳掌",
+            "右腳伸直，雙手拉毛巾把腳往上抬",
+            "抬到大腿後側有拉伸感即停，左腳平放，換邊重複"
+          ],
+          "holdSeconds": 30,
+          "reps": 3,
+          "sets": 1,
+          "cautions": [
+            "膝蓋伸直但不要鎖死",
+            "下背保持貼地",
+            "出現小腿或腳底麻感時降低角度"
+          ],
+          "evidence": {
+            "level": "低",
+            "summary": "靜態伸展每次維持約 30 秒就夠（60 秒沒有比較好），每天 1 次和 3 次效果相同；關鍵是每週至少 5 天、持續 4–6 週以上。",
+            "sources": [
+              {
+                "label": "Bandy 1997，Phys Ther",
+                "url": "https://doi.org/10.1093/ptj/77.10.1090"
+              },
+              {
+                "label": "Thomas 2018，Int J Sports Med 統合分析",
+                "url": "https://doi.org/10.1055/s-0044-101146"
+              }
+            ]
+          }
+        },
+        {
+          "name": "坐椅前傾",
+          "video": "videos/placeholder.mp4",
+          "steps": [
+            "坐在椅子前緣，右腳往前伸直，腳跟著地、腳尖朝上",
+            "背部挺直，從髖部往前傾",
+            "感覺右大腿後側有拉伸感，換邊重複"
+          ],
+          "holdSeconds": 30,
+          "reps": 2,
+          "sets": 1,
+          "cautions": [
+            "前傾時背部不要拱起",
+            "椅子要穩固"
+          ],
+          "evidence": {
+            "level": "低",
+            "summary": "靜態伸展每次維持約 30 秒就夠（60 秒沒有比較好），每天 1 次和 3 次效果相同；關鍵是每週至少 5 天、持續 4–6 週以上。",
+            "sources": [
+              {
+                "label": "Bandy 1997，Phys Ther",
+                "url": "https://doi.org/10.1093/ptj/77.10.1090"
+              },
+              {
+                "label": "Thomas 2018，Int J Sports Med 統合分析",
+                "url": "https://doi.org/10.1055/s-0044-101146"
+              }
+            ]
+          }
+        }
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "quadriceps",
+      "nameZh": "股四頭肌",
+      "nameEn": "Quadriceps femoris",
+      "region": "腿",
+      "layer": "淺層",
+      "aliases": [
+        "大腿前側肌群",
+        "前大腿",
+        "Quads"
+      ],
+      "meshes": [
+        "Rectus femoris muscle",
+        "Vastus lateralis muscle",
+        "Vastus medialis muscle",
+        "Vastus intermedius muscle"
+      ],
+      "origin": "股直肌：髂前下棘與髖臼上緣；股外側肌、股內側肌、股中間肌：股骨上段與粗線",
+      "insertion": "經髕骨與髕韌帶止於脛骨粗隆",
+      "action": "膝關節伸展；股直肌另協助髖關節屈曲",
+      "techniques": [
+        {
+          "type": "推",
+          "video": "videos/placeholder.mp4",
+          "clientPosition": "仰臥",
+          "steps": [
+            "客人仰臥，膝下墊小枕",
+            "以掌根從膝蓋上方往髖部方向推",
+            "分內、中、外三條推線，每條 3–5 次"
+          ],
+          "pressureAndDuration": "中等到較深的力道，約 3–5 分鐘",
+          "contraindications": [
+            "不要壓在髕骨上",
+            "大腿內側上段（鼠蹊部附近）有股動脈，力道減輕",
+            "服用抗凝血藥物、易瘀青者減輕力道"
+          ],
+          "evidence": {
+            "level": "低",
+            "summary": "運動後 6–30 分鐘的按摩（瑞典式或推拿）能減輕 24–72 小時的延遲性肌肉痠痛與疲勞感，在各種恢復方法中效果最大；但不會提升衝刺、跳躍、力量等運動表現。部分效果可能來自安慰劑。",
+            "sources": [
+              {
+                "label": "Guo 2017，Front Physiol 統合分析",
+                "url": "https://doi.org/10.3389/fphys.2017.00747"
+              },
+              {
+                "label": "Dupuy 2018，Front Physiol 統合分析",
+                "url": "https://doi.org/10.3389/fphys.2018.00403"
+              },
+              {
+                "label": "Davis 2020，BMJ Open Sport Exerc Med 統合分析",
+                "url": "https://doi.org/10.1136/bmjsem-2019-000614"
+              }
+            ]
+          }
+        },
+        {
+          "type": "拿",
+          "video": "videos/placeholder.mp4",
+          "clientPosition": "仰臥",
+          "steps": [
+            "雙手拇指與其餘四指相對，拿起大腿前側肌群",
+            "提起、揉捏、放下，從大腿上段往膝蓋方向移動",
+            "來回 3 趟"
+          ],
+          "pressureAndDuration": "中等力道，約 3 分鐘",
+          "contraindications": [
+            "不要捏到髕骨",
+            "肌肉拉傷急性期不做",
+            "皮膚破損、急性發炎或腫脹處避開"
+          ],
+          "evidence": {
+            "level": "低",
+            "summary": "運動後 6–30 分鐘的按摩（瑞典式或推拿）能減輕 24–72 小時的延遲性肌肉痠痛與疲勞感，在各種恢復方法中效果最大；但不會提升衝刺、跳躍、力量等運動表現。部分效果可能來自安慰劑。",
+            "sources": [
+              {
+                "label": "Guo 2017，Front Physiol 統合分析",
+                "url": "https://doi.org/10.3389/fphys.2017.00747"
+              },
+              {
+                "label": "Dupuy 2018，Front Physiol 統合分析",
+                "url": "https://doi.org/10.3389/fphys.2018.00403"
+              },
+              {
+                "label": "Davis 2020，BMJ Open Sport Exerc Med 統合分析",
+                "url": "https://doi.org/10.1136/bmjsem-2019-000614"
+              }
+            ]
+          }
+        },
+        {
+          "type": "揉",
+          "video": "videos/placeholder.mp4",
+          "clientPosition": "仰臥",
+          "steps": [
+            "以掌根在大腿外側（股外側肌）做環狀揉動",
+            "由髖部下方揉到膝蓋外上方",
+            "來回 3–4 趟"
+          ],
+          "pressureAndDuration": "中等到較深的力道，約 3 分鐘",
+          "contraindications": [
+            "靜脈曲張處避開",
+            "皮膚破損、急性發炎或腫脹處避開"
+          ],
+          "evidence": {
+            "level": "低",
+            "summary": "運動後 6–30 分鐘的按摩（瑞典式或推拿）能減輕 24–72 小時的延遲性肌肉痠痛與疲勞感，在各種恢復方法中效果最大；但不會提升衝刺、跳躍、力量等運動表現。部分效果可能來自安慰劑。",
+            "sources": [
+              {
+                "label": "Guo 2017，Front Physiol 統合分析",
+                "url": "https://doi.org/10.3389/fphys.2017.00747"
+              },
+              {
+                "label": "Dupuy 2018，Front Physiol 統合分析",
+                "url": "https://doi.org/10.3389/fphys.2018.00403"
+              },
+              {
+                "label": "Davis 2020，BMJ Open Sport Exerc Med 統合分析",
+                "url": "https://doi.org/10.1136/bmjsem-2019-000614"
+              }
+            ]
+          }
+        }
+      ],
+      "stretches": [
+        {
+          "name": "站姿後拉腳踝",
+          "video": "videos/placeholder.mp4",
+          "steps": [
+            "站姿，左手扶牆或椅背",
+            "右膝彎曲，右手抓住右腳踝往臀部拉",
+            "兩側膝蓋靠攏、骨盆微微往前推，感覺右大腿前側有拉伸感，換邊重複"
+          ],
+          "holdSeconds": 30,
+          "reps": 2,
+          "sets": 1,
+          "cautions": [
+            "下背不要過度反弓",
+            "膝蓋不適時改用毛巾套在腳踝拉",
+            "平衡不佳者扶穩再做"
+          ],
+          "evidence": {
+            "level": "低",
+            "summary": "靜態伸展每次維持約 30 秒就夠（60 秒沒有比較好），每天 1 次和 3 次效果相同；關鍵是每週至少 5 天、持續 4–6 週以上。",
+            "sources": [
+              {
+                "label": "Bandy 1997，Phys Ther",
+                "url": "https://doi.org/10.1093/ptj/77.10.1090"
+              },
+              {
+                "label": "Thomas 2018，Int J Sports Med 統合分析",
+                "url": "https://doi.org/10.1055/s-0044-101146"
+              }
+            ]
+          }
+        }
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "gastrocnemius",
+      "nameZh": "腓腸肌",
+      "nameEn": "Gastrocnemius",
+      "region": "腿",
+      "layer": "淺層",
+      "aliases": [
+        "小腿肚",
+        "小腿後側",
+        "Calf"
+      ],
+      "meshes": [
+        "Lateral head of gastrocnemius",
+        "Medial head of gastrocnemius"
+      ],
+      "origin": "股骨內上髁與外上髁後面",
+      "insertion": "經跟腱止於跟骨",
+      "action": "踝關節蹠屈（踮腳）；協助膝關節屈曲",
+      "techniques": [
+        {
+          "type": "拿",
+          "video": "videos/placeholder.mp4",
+          "clientPosition": "俯臥",
+          "steps": [
+            "客人俯臥，腳踝下墊小枕",
+            "以拇指與其餘四指相對拿起小腿肚",
+            "提起、揉捏、放下，從膝窩下方往跟腱方向移動，來回 3 趟"
+          ],
+          "pressureAndDuration": "中等力道，約 3 分鐘",
+          "contraindications": [
+            "避開膝窩",
+            "靜脈曲張處避開",
+            "小腿突然紅腫熱痛（懷疑深部靜脈栓塞）時不做，建議就醫"
+          ],
+          "evidence": {
+            "level": "低",
+            "summary": "運動後按摩小腿可以減輕延遲性痠痛；夜間小腿抽筋則沒有按摩的研究。",
+            "sources": [
+              {
+                "label": "Guo 2017，Front Physiol 統合分析",
+                "url": "https://doi.org/10.3389/fphys.2017.00747"
+              },
+              {
+                "label": "Hawke 2021，Cochrane 系統性回顧",
+                "url": "https://doi.org/10.1002/14651858.CD008496.pub3"
+              }
+            ]
+          }
+        },
+        {
+          "type": "推",
+          "video": "videos/placeholder.mp4",
+          "clientPosition": "俯臥",
+          "steps": [
+            "以掌根或拇指從跟腱上方往膝窩方向推",
+            "分內側頭與外側頭兩條推線，每條 3–5 次",
+            "朝心臟方向推，速度放慢"
+          ],
+          "pressureAndDuration": "中等力道，約 3 分鐘",
+          "contraindications": [
+            "推到膝窩下方即停",
+            "服用抗凝血藥物、易瘀青者減輕力道",
+            "小腿突然紅腫熱痛時不做，建議就醫"
+          ],
+          "evidence": {
+            "level": "低",
+            "summary": "運動後按摩小腿可以減輕延遲性痠痛；夜間小腿抽筋則沒有按摩的研究。",
+            "sources": [
+              {
+                "label": "Guo 2017，Front Physiol 統合分析",
+                "url": "https://doi.org/10.3389/fphys.2017.00747"
+              },
+              {
+                "label": "Hawke 2021，Cochrane 系統性回顧",
+                "url": "https://doi.org/10.1002/14651858.CD008496.pub3"
+              }
+            ]
+          }
+        }
+      ],
+      "stretches": [
+        {
+          "name": "弓步推牆",
+          "video": "videos/placeholder.mp4",
+          "steps": [
+            "面對牆站，雙手扶牆",
+            "右腳往後退一大步，腳跟踩地、腳尖朝前，右膝伸直",
+            "身體往牆壁方向前傾，感覺右小腿肚有拉伸感，換邊重複"
+          ],
+          "holdSeconds": 30,
+          "reps": 3,
+          "sets": 1,
+          "cautions": [
+            "後腳腳跟不要離地",
+            "膝蓋要伸直才拉得到腓腸肌",
+            "跟腱疼痛時減少角度"
+          ],
+          "evidence": {
+            "level": "低",
+            "summary": "50 歲以上的人每天伸展小腿與大腿後側、連續 6 週，夜間抽筋的嚴重度略降（約 1.3 分，0–10），次數是否減少不確定。",
+            "sources": [
+              {
+                "label": "Hawke 2021，Cochrane 系統性回顧",
+                "url": "https://doi.org/10.1002/14651858.CD008496.pub3"
+              }
+            ]
+          }
+        }
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "pectoralis-major",
+      "nameZh": "胸大肌",
+      "nameEn": "Pectoralis major",
+      "region": "胸",
+      "layer": "淺層",
+      "aliases": [
+        "胸肌",
+        "大胸肌",
+        "Pecs"
+      ],
+      "meshes": [
+        "Clavicular head of pectoralis major muscle",
+        "Sternocostal head of pectoralis major muscle",
+        "Abdominal part of pectoralis major muscle"
+      ],
+      "origin": "鎖骨內側半、胸骨與第 1–6 肋軟骨、腹直肌鞘前層",
+      "insertion": "肱骨大結節嵴",
+      "action": "肩關節內收與內旋；鎖骨部協助肩關節屈曲；胸肋部從屈曲位協助肩關節伸展",
+      "techniques": [
+        {
+          "type": "揉",
+          "video": "videos/placeholder.mp4",
+          "clientPosition": "仰臥",
+          "steps": [
+            "客人仰臥，手臂放在身體兩側",
+            "以掌根或四指在鎖骨下方往腋前方向做環狀揉動",
+            "由胸骨旁往肩膀方向分區揉，來回 3–4 趟"
+          ],
+          "pressureAndDuration": "輕到中等力道，約 3 分鐘",
+          "contraindications": [
+            "操作前先說明部位並取得客人同意",
+            "避開乳房組織，只在鎖骨下方與腋前操作",
+            "肋骨骨折或胸部術後不做"
+          ],
+          "evidence": {
+            "level": "間接證據",
+            "summary": "沒有找到針對胸大肌的按摩研究。運動後痠痛的統合分析（原研究對象是運動後痠痛的各部位肌肉，推論到胸大肌）顯示，按摩可以減輕之後 1–3 天的痠痛，但試驗品質低。想改善圓肩，有研究用的是胸小肌伸展與肩胛鬆動，不是按摩。",
+            "sources": [
+              {
+                "label": "Guo 2017，運動後痠痛統合分析",
+                "url": "https://doi.org/10.3389/fphys.2017.00747"
+              },
+              {
+                "label": "Fani 2020，J Bodyw Mov Ther",
+                "url": "https://doi.org/10.1016/j.jbmt.2020.07.021"
+              }
+            ]
+          }
+        },
+        {
+          "type": "拿",
+          "video": "videos/placeholder.mp4",
+          "clientPosition": "仰臥",
+          "steps": [
+            "客人手臂稍微外展",
+            "以拇指在前、四指在腋窩前壁後側，拿起腋前皺褶處的胸大肌",
+            "提起、揉捏、放下，重複 5–8 次"
+          ],
+          "pressureAndDuration": "中等力道，約 2 分鐘",
+          "contraindications": [
+            "四指不要深入腋窩深處（淋巴與神經血管所在）",
+            "操作前先說明部位並取得客人同意",
+            "皮膚破損、急性發炎或腫脹處避開"
+          ],
+          "evidence": {
+            "level": "間接證據",
+            "summary": "沒有找到針對胸大肌的按摩研究。運動後痠痛的統合分析（原研究對象是運動後痠痛的各部位肌肉，推論到胸大肌）顯示，按摩可以減輕之後 1–3 天的痠痛，但試驗品質低。想改善圓肩，有研究用的是胸小肌伸展與肩胛鬆動，不是按摩。",
+            "sources": [
+              {
+                "label": "Guo 2017，運動後痠痛統合分析",
+                "url": "https://doi.org/10.3389/fphys.2017.00747"
+              },
+              {
+                "label": "Fani 2020，J Bodyw Mov Ther",
+                "url": "https://doi.org/10.1016/j.jbmt.2020.07.021"
+              }
+            ]
+          }
+        }
+      ],
+      "stretches": [
+        {
+          "name": "門框擴胸",
+          "video": "videos/placeholder.mp4",
+          "steps": [
+            "站在門框中，右手肘彎曲 90 度，前臂貼住門框，手肘與肩同高",
+            "身體慢慢往前跨一小步，並稍微轉向左側",
+            "感覺右胸前側有拉伸感，換邊重複"
+          ],
+          "holdSeconds": 30,
+          "reps": 2,
+          "sets": 1,
+          "cautions": [
+            "肩膀前側有夾擠或不穩感時降低手肘高度",
+            "不要聳肩",
+            "肩關節曾脫臼者先確認醫囑"
+          ],
+          "evidence": {
+            "level": "低",
+            "summary": "比較三種胸小肌伸展，自己做的單側伸展（手臂靠住門框、身體轉離）拉長最多；但每天伸展 6 週後，胸小肌長度與肩胛動作沒有改變，只有肩痛者的手臂功能分數改善。",
+            "sources": [
+              {
+                "label": "Borstad 2006，J Shoulder Elbow Surg",
+                "url": "https://doi.org/10.1016/j.jse.2005.08.011"
+              },
+              {
+                "label": "Rosa 2017，J Hand Ther",
+                "url": "https://doi.org/10.1016/j.jht.2016.06.006"
+              }
+            ]
+          }
+        }
+      ],
+      "reviewed": false
+    }
+  ],
+  "nameOnly": [
+    { "id": "scalenes", "nameZh": "斜角肌", "nameEn": "Scalenes", "region": "頸", "layer": "深層", "meshes": ["Scalenus anterior muscle", "Scalenus medius muscle", "Scalenus posterior muscle"] },
+    { "id": "supraspinatus", "nameZh": "棘上肌", "nameEn": "Supraspinatus", "region": "肩", "layer": "深層", "meshes": ["Supraspinatus muscle"] },
+    { "id": "serratus-anterior", "nameZh": "前鋸肌", "nameEn": "Serratus anterior", "region": "胸", "layer": "淺層", "meshes": ["Serratus anterior muscle"] },
+    { "id": "tibialis-anterior", "nameZh": "脛前肌", "nameEn": "Tibialis anterior", "region": "腿", "layer": "淺層", "meshes": ["Tibialis anterior muscle"] },
+    { "id": "biceps-brachii", "nameZh": "肱二頭肌", "nameEn": "Biceps brachii", "region": "手臂", "layer": "淺層", "meshes": ["Long head of biceps brachii", "Short head of biceps brachii"] },
+    { "id": "triceps-brachii", "nameZh": "肱三頭肌", "nameEn": "Triceps brachii", "region": "手臂", "layer": "淺層", "meshes": ["Long head of triceps brachii", "Lateral head of triceps brachii", "Medial head of triceps brachii"] },
+    { "id": "splenius-capitis", "nameZh": "頭夾肌", "nameEn": "Splenius capitis", "region": "頸", "layer": "深層", "meshes": ["Splenius capitis muscle"] },
+    { "id": "splenius-colli", "nameZh": "頸夾肌", "nameEn": "Splenius colli", "region": "頸", "layer": "深層", "meshes": ["Splenius colli muscle"] },
+    { "id": "suboccipitals", "nameZh": "枕下肌群", "nameEn": "Suboccipital muscles", "region": "頸", "layer": "深層", "aliases": ["頭後大直肌", "頭後小直肌", "頭上斜肌", "頭下斜肌", "Suboccipitals"], "meshes": ["Rectus posterior major capitis muscle", "Rectus posterior minor capitis muscle", "Obliquus superior capitis muscle", "Obliquus inferior capitis muscle"] },
+    { "id": "longus-colli", "nameZh": "頸長肌", "nameEn": "Longus colli", "region": "頸", "layer": "深層", "meshes": ["Longus colli muscle"] },
+    { "id": "longus-capitis", "nameZh": "頭長肌", "nameEn": "Longus capitis", "region": "頸", "layer": "深層", "meshes": ["Longus capitis muscle"] },
+    { "id": "rectus-capitis-anterior", "nameZh": "頭前直肌", "nameEn": "Rectus capitis anterior", "region": "頸", "layer": "深層", "meshes": ["Rectus anterior capitis muscle"] },
+    { "id": "rectus-capitis-lateralis", "nameZh": "頭外側直肌", "nameEn": "Rectus capitis lateralis", "region": "頸", "layer": "深層", "meshes": ["Rectus lateralis capitis muscle"] },
+    { "id": "infraspinatus", "nameZh": "棘下肌", "nameEn": "Infraspinatus", "region": "肩", "layer": "淺層", "meshes": ["Infraspinatus muscle"] },
+    { "id": "teres-minor", "nameZh": "小圓肌", "nameEn": "Teres minor", "region": "肩", "layer": "深層", "meshes": ["Teres minor muscle"] },
+    { "id": "teres-major", "nameZh": "大圓肌", "nameEn": "Teres major", "region": "肩", "layer": "淺層", "meshes": ["Teres major muscle"] },
+    { "id": "subscapularis", "nameZh": "肩胛下肌", "nameEn": "Subscapularis", "region": "肩", "layer": "深層", "meshes": ["Subscapularis muscle"] },
+    { "id": "semispinalis", "nameZh": "半棘肌", "nameEn": "Semispinalis", "region": "背", "layer": "深層", "meshes": ["Semispinalis colli muscle", "Semispinalis thoracis muscle"] },
+    { "id": "multifidus", "nameZh": "多裂肌", "nameEn": "Multifidus", "region": "背", "layer": "深層", "meshes": ["Multifidus colli muscle", "Multifidus thoracis muscle", "Multifidus lumborum muscle"] },
+    { "id": "rotatores", "nameZh": "迴旋肌", "nameEn": "Rotatores", "region": "背", "layer": "深層", "meshes": ["Rotatores"] },
+    { "id": "interspinales", "nameZh": "棘間肌", "nameEn": "Interspinales", "region": "背", "layer": "深層", "meshes": ["Interspinales colli muscles", "Interspinales thoracis muscles", "Interspinales lumborum muscles"] },
+    { "id": "intertransversarii", "nameZh": "橫突間肌", "nameEn": "Intertransversarii", "region": "背", "layer": "深層", "meshes": ["Dorsal parts of lateral intertransversarii lumborum muscles", "Ventral parts of lateral intertransversarii lumborum muscles"] },
+    { "id": "levatores-costarum", "nameZh": "提肋肌", "nameEn": "Levatores costarum", "region": "背", "layer": "深層", "meshes": ["Levatores breves costarum", "Levatores longi costarum"] },
+    { "id": "serratus-posterior-superior", "nameZh": "上後鋸肌", "nameEn": "Serratus posterior superior", "region": "背", "layer": "深層", "meshes": ["Serratus posterior superior muscle"] },
+    { "id": "serratus-posterior-inferior", "nameZh": "下後鋸肌", "nameEn": "Serratus posterior inferior", "region": "背", "layer": "深層", "meshes": ["Serratus posterior inferior muscle"] },
+    { "id": "gluteus-minimus", "nameZh": "臀小肌", "nameEn": "Gluteus minimus", "region": "腰臀", "layer": "深層", "meshes": ["Gluteus minimus muscle"] },
+    { "id": "superior-gemellus", "nameZh": "上孖肌", "nameEn": "Superior gemellus", "region": "腰臀", "layer": "深層", "meshes": ["Superior gemellus muscle"] },
+    { "id": "inferior-gemellus", "nameZh": "下孖肌", "nameEn": "Inferior gemellus", "region": "腰臀", "layer": "深層", "meshes": ["Inferior gemellus muscle"] },
+    { "id": "obturator-internus", "nameZh": "閉孔內肌", "nameEn": "Obturator internus", "region": "腰臀", "layer": "深層", "meshes": ["Obturator internus"] },
+    { "id": "obturator-externus", "nameZh": "閉孔外肌", "nameEn": "Obturator externus", "region": "腰臀", "layer": "深層", "meshes": ["Obturator externus"] },
+    { "id": "quadratus-femoris", "nameZh": "股方肌", "nameEn": "Quadratus femoris", "region": "腰臀", "layer": "深層", "meshes": ["Quadratus femoris muscle"] },
+    { "id": "psoas-major", "nameZh": "腰大肌", "nameEn": "Psoas major", "region": "腰臀", "layer": "深層", "aliases": ["髂腰肌", "Psoas", "Iliopsoas"], "meshes": ["Psoas major"] },
+    { "id": "iliacus", "nameZh": "髂肌", "nameEn": "Iliacus", "region": "腰臀", "layer": "深層", "aliases": ["髂腰肌", "Iliopsoas"], "meshes": ["Iliacus muscle"] },
+    { "id": "adductor-magnus", "nameZh": "大收肌", "nameEn": "Adductor magnus", "region": "腿", "layer": "深層", "aliases": ["大內收肌", "內收肌"], "meshes": ["Adductor magnus", "Adductor minimus"] },
+    { "id": "adductor-longus", "nameZh": "內收長肌", "nameEn": "Adductor longus", "region": "腿", "layer": "淺層", "aliases": ["長收肌", "內收肌"], "meshes": ["Adductor longus"] },
+    { "id": "adductor-brevis", "nameZh": "內收短肌", "nameEn": "Adductor brevis", "region": "腿", "layer": "深層", "aliases": ["短收肌", "內收肌"], "meshes": ["Adductor brevis"] },
+    { "id": "pectineus", "nameZh": "恥骨肌", "nameEn": "Pectineus", "region": "腿", "layer": "淺層", "meshes": ["Pectineus muscle"] },
+    { "id": "gracilis", "nameZh": "股薄肌", "nameEn": "Gracilis", "region": "腿", "layer": "淺層", "meshes": ["Gracilis muscle"] },
+    { "id": "sartorius", "nameZh": "縫匠肌", "nameEn": "Sartorius", "region": "腿", "layer": "淺層", "meshes": ["Sartorius muscle"] },
+    { "id": "iliotibial-tract", "nameZh": "髂脛束", "nameEn": "Iliotibial tract", "region": "腿", "layer": "淺層", "aliases": ["IT band", "ITB"], "meshes": ["Iliotibial tract"] },
+    { "id": "popliteus", "nameZh": "膕肌", "nameEn": "Popliteus", "region": "腿", "layer": "深層", "meshes": ["Popliteus muscle"] },
+    { "id": "soleus", "nameZh": "比目魚肌", "nameEn": "Soleus", "region": "腿", "layer": "深層", "aliases": ["小腿肚"], "meshes": ["Soleus muscle"] },
+    { "id": "plantaris", "nameZh": "蹠肌", "nameEn": "Plantaris", "region": "腿", "layer": "深層", "meshes": ["Plantaris muscle"] },
+    { "id": "calcaneal-tendon", "nameZh": "跟腱", "nameEn": "Calcaneal tendon", "region": "腿", "layer": "淺層", "aliases": ["阿基里斯腱", "Achilles tendon"], "meshes": ["Calcaneal tendon"] },
+    { "id": "tibialis-posterior", "nameZh": "脛後肌", "nameEn": "Tibialis posterior", "region": "腿", "layer": "深層", "meshes": ["Tibialis posterior muscle"] },
+    { "id": "flexor-digitorum-longus", "nameZh": "屈趾長肌", "nameEn": "Flexor digitorum longus", "region": "腿", "layer": "深層", "meshes": ["Flexor digitorum longus"] },
+    { "id": "flexor-hallucis-longus", "nameZh": "屈拇趾長肌", "nameEn": "Flexor hallucis longus", "region": "腿", "layer": "深層", "meshes": ["Flexor hallucis longus"] },
+    { "id": "extensor-digitorum-longus", "nameZh": "伸趾長肌", "nameEn": "Extensor digitorum longus", "region": "腿", "layer": "淺層", "meshes": ["Extensor digitorum longus", "Tendon of extensor digitorum longus"] },
+    { "id": "extensor-hallucis-longus", "nameZh": "伸拇趾長肌", "nameEn": "Extensor hallucis longus", "region": "腿", "layer": "深層", "meshes": ["Extensor hallucis longus"] },
+    { "id": "fibularis-longus", "nameZh": "腓骨長肌", "nameEn": "Fibularis longus", "region": "腿", "layer": "淺層", "aliases": ["腓長肌", "Peroneus longus"], "meshes": ["Fibularis longus muscle"] },
+    { "id": "fibularis-brevis", "nameZh": "腓骨短肌", "nameEn": "Fibularis brevis", "region": "腿", "layer": "深層", "aliases": ["腓短肌", "Peroneus brevis"], "meshes": ["Fibularis brevis muscle"] },
+    { "id": "fibularis-tertius", "nameZh": "第三腓骨肌", "nameEn": "Fibularis tertius", "region": "腿", "layer": "淺層", "aliases": ["Peroneus tertius"], "meshes": ["Fibularis tertius muscle"] },
+    { "id": "extensor-digitorum-brevis", "nameZh": "伸趾短肌", "nameEn": "Extensor digitorum brevis", "region": "腿", "layer": "淺層", "meshes": ["Extensor digitorum brevis"] },
+    { "id": "extensor-hallucis-brevis", "nameZh": "伸拇趾短肌", "nameEn": "Extensor hallucis brevis", "region": "腿", "layer": "淺層", "meshes": ["Extensor hallucis brevis"] },
+    { "id": "plantar-aponeurosis", "nameZh": "足底筋膜", "nameEn": "Plantar aponeurosis", "region": "腿", "layer": "淺層", "aliases": ["蹠腱膜", "Plantar fascia"], "meshes": ["Plantar aponeurosis"] },
+    { "id": "abductor-hallucis", "nameZh": "外展拇趾肌", "nameEn": "Abductor hallucis", "region": "腿", "layer": "淺層", "meshes": ["Abductor hallucis"] },
+    { "id": "flexor-digitorum-brevis", "nameZh": "屈趾短肌", "nameEn": "Flexor digitorum brevis", "region": "腿", "layer": "淺層", "meshes": ["Flexor digitorum brevis"] },
+    { "id": "abductor-digiti-minimi-foot", "nameZh": "外展小趾肌", "nameEn": "Abductor digiti minimi (foot)", "region": "腿", "layer": "淺層", "meshes": ["Abductor digiti minimi of foot"] },
+    { "id": "quadratus-plantae", "nameZh": "蹠方肌", "nameEn": "Quadratus plantae", "region": "腿", "layer": "深層", "meshes": ["Quadratus plantae muscle"] },
+    { "id": "lumbricals-foot", "nameZh": "足蚓狀肌", "nameEn": "Lumbricals (foot)", "region": "腿", "layer": "深層", "meshes": ["Lumbrical muscles of foot"] },
+    { "id": "flexor-hallucis-brevis", "nameZh": "屈拇趾短肌", "nameEn": "Flexor hallucis brevis", "region": "腿", "layer": "深層", "meshes": ["Medial head of flexor hallucis brevis", "Lateral head of flexor hallucis brevis"] },
+    { "id": "adductor-hallucis", "nameZh": "內收拇趾肌", "nameEn": "Adductor hallucis", "region": "腿", "layer": "深層", "meshes": ["Oblique head of adductor hallucis", "Transverse head of adductor hallucis"] },
+    { "id": "flexor-digiti-minimi-foot", "nameZh": "屈小趾短肌", "nameEn": "Flexor digiti minimi brevis (foot)", "region": "腿", "layer": "深層", "meshes": ["Flexor digiti minimi of foot"] },
+    { "id": "opponens-digiti-minimi-foot", "nameZh": "小趾對掌肌", "nameEn": "Opponens digiti minimi (foot)", "region": "腿", "layer": "深層", "meshes": ["Opponens digiti minimi muscle of foot"] },
+    { "id": "dorsal-interossei-foot", "nameZh": "足背側骨間肌", "nameEn": "Dorsal interossei (foot)", "region": "腿", "layer": "深層", "meshes": ["Dorsal interossei muscles of foot"] },
+    { "id": "plantar-interossei", "nameZh": "蹠側骨間肌", "nameEn": "Plantar interossei", "region": "腿", "layer": "深層", "meshes": ["Plantar interossei muscles"] },
+    { "id": "pectoralis-minor", "nameZh": "胸小肌", "nameEn": "Pectoralis minor", "region": "胸", "layer": "深層", "meshes": ["Pectoralis minor muscle"] },
+    { "id": "subclavius", "nameZh": "鎖骨下肌", "nameEn": "Subclavius", "region": "胸", "layer": "深層", "meshes": ["Subclavius muscle"] },
+    { "id": "brachialis", "nameZh": "肱肌", "nameEn": "Brachialis", "region": "手臂", "layer": "深層", "meshes": ["Brachialis muscle"] },
+    { "id": "coracobrachialis", "nameZh": "喙肱肌", "nameEn": "Coracobrachialis", "region": "手臂", "layer": "深層", "meshes": ["Coracobrachialis muscle"] },
+    { "id": "anconeus", "nameZh": "肘肌", "nameEn": "Anconeus", "region": "手臂", "layer": "淺層", "meshes": ["Anconeus muscle"] },
+    { "id": "brachioradialis", "nameZh": "肱橈肌", "nameEn": "Brachioradialis", "region": "手臂", "layer": "淺層", "meshes": ["Brachioradialis muscle"] },
+    { "id": "pronator-teres", "nameZh": "旋前圓肌", "nameEn": "Pronator teres", "region": "手臂", "layer": "淺層", "meshes": ["Superficial head of pronator teres", "Deep head of pronator teres"] },
+    { "id": "pronator-quadratus", "nameZh": "旋前方肌", "nameEn": "Pronator quadratus", "region": "手臂", "layer": "深層", "meshes": ["Pronator quadratus"] },
+    { "id": "supinator", "nameZh": "旋後肌", "nameEn": "Supinator", "region": "手臂", "layer": "深層", "meshes": ["Supinator"] },
+    { "id": "flexor-carpi-radialis", "nameZh": "橈側屈腕肌", "nameEn": "Flexor carpi radialis", "region": "手臂", "layer": "淺層", "aliases": ["前臂屈肌"], "meshes": ["Flexor carpi radialis"] },
+    { "id": "palmaris-longus", "nameZh": "掌長肌", "nameEn": "Palmaris longus", "region": "手臂", "layer": "淺層", "aliases": ["前臂屈肌"], "meshes": ["Palmaris longus muscle"] },
+    { "id": "flexor-carpi-ulnaris", "nameZh": "尺側屈腕肌", "nameEn": "Flexor carpi ulnaris", "region": "手臂", "layer": "淺層", "aliases": ["前臂屈肌"], "meshes": ["Humeral head of flexor carpi ulnaris", "Ulnar head of flexor carpi ulnaris"] },
+    { "id": "flexor-digitorum-superficialis", "nameZh": "屈指淺肌", "nameEn": "Flexor digitorum superficialis", "region": "手臂", "layer": "深層", "aliases": ["前臂屈肌"], "meshes": ["Humero-ulnar head of flexor digitorum superficialis", "Radial head of flexor digitorum superficialis"] },
+    { "id": "flexor-digitorum-profundus", "nameZh": "屈指深肌", "nameEn": "Flexor digitorum profundus", "region": "手臂", "layer": "深層", "aliases": ["前臂屈肌"], "meshes": ["Flexor digitorum profundus"] },
+    { "id": "flexor-pollicis-longus", "nameZh": "屈拇長肌", "nameEn": "Flexor pollicis longus", "region": "手臂", "layer": "深層", "meshes": ["Flexor pollicis longus"] },
+    { "id": "extensor-carpi-radialis-longus", "nameZh": "橈側伸腕長肌", "nameEn": "Extensor carpi radialis longus", "region": "手臂", "layer": "淺層", "aliases": ["前臂伸肌"], "meshes": ["Extensor carpi radialis longus"] },
+    { "id": "extensor-carpi-radialis-brevis", "nameZh": "橈側伸腕短肌", "nameEn": "Extensor carpi radialis brevis", "region": "手臂", "layer": "淺層", "aliases": ["前臂伸肌", "網球肘"], "meshes": ["Extensor carpi radialis brevis"] },
+    { "id": "extensor-digitorum", "nameZh": "伸指肌", "nameEn": "Extensor digitorum", "region": "手臂", "layer": "淺層", "aliases": ["前臂伸肌"], "meshes": ["Extensor digitorum"] },
+    { "id": "extensor-digiti-minimi", "nameZh": "伸小指肌", "nameEn": "Extensor digiti minimi", "region": "手臂", "layer": "淺層", "aliases": ["前臂伸肌"], "meshes": ["Extensor digiti minimi"] },
+    { "id": "extensor-carpi-ulnaris", "nameZh": "尺側伸腕肌", "nameEn": "Extensor carpi ulnaris", "region": "手臂", "layer": "淺層", "aliases": ["前臂伸肌"], "meshes": ["Humeral head of extensor carpi ulnaris", "Ulnar head of extensor carpi ulnaris"] },
+    { "id": "abductor-pollicis-longus", "nameZh": "外展拇長肌", "nameEn": "Abductor pollicis longus", "region": "手臂", "layer": "深層", "meshes": ["Abductor pollicis longus"] },
+    { "id": "extensor-pollicis-brevis", "nameZh": "伸拇短肌", "nameEn": "Extensor pollicis brevis", "region": "手臂", "layer": "深層", "meshes": ["Extensor pollicis brevis"] },
+    { "id": "extensor-pollicis-longus", "nameZh": "伸拇長肌", "nameEn": "Extensor pollicis longus", "region": "手臂", "layer": "深層", "meshes": ["Extensor pollicis longus"] },
+    { "id": "extensor-indicis", "nameZh": "伸食指肌", "nameEn": "Extensor indicis", "region": "手臂", "layer": "深層", "meshes": ["Extensor indicis"] },
+    { "id": "palmar-aponeurosis", "nameZh": "掌腱膜", "nameEn": "Palmar aponeurosis", "region": "手臂", "layer": "淺層", "meshes": ["Palmar aponeurosis"] },
+    { "id": "abductor-pollicis-brevis", "nameZh": "外展拇短肌", "nameEn": "Abductor pollicis brevis", "region": "手臂", "layer": "淺層", "aliases": ["大魚際"], "meshes": ["Abductor pollicis brevis"] },
+    { "id": "flexor-pollicis-brevis", "nameZh": "屈拇短肌", "nameEn": "Flexor pollicis brevis", "region": "手臂", "layer": "淺層", "aliases": ["大魚際"], "meshes": ["Superficial head of flexor pollicis brevis", "Deep head of flexor pollicis brevis"] },
+    { "id": "opponens-pollicis", "nameZh": "拇對掌肌", "nameEn": "Opponens pollicis", "region": "手臂", "layer": "深層", "aliases": ["大魚際"], "meshes": ["Opponens pollicis muscle"] },
+    { "id": "adductor-pollicis", "nameZh": "內收拇肌", "nameEn": "Adductor pollicis", "region": "手臂", "layer": "深層", "aliases": ["虎口"], "meshes": ["Oblique head of adductor pollicis", "Transverse head of adductor pollicis"] },
+    { "id": "abductor-digiti-minimi-hand", "nameZh": "外展小指肌", "nameEn": "Abductor digiti minimi (hand)", "region": "手臂", "layer": "淺層", "aliases": ["小魚際"], "meshes": ["Abductor digiti minimi of hand"] },
+    { "id": "flexor-digiti-minimi-hand", "nameZh": "屈小指短肌", "nameEn": "Flexor digiti minimi brevis (hand)", "region": "手臂", "layer": "淺層", "aliases": ["小魚際"], "meshes": ["Flexor digiti minimi of hand"] },
+    { "id": "opponens-digiti-minimi-hand", "nameZh": "小指對掌肌", "nameEn": "Opponens digiti minimi (hand)", "region": "手臂", "layer": "深層", "aliases": ["小魚際"], "meshes": ["Opponens digiti minimi muscle of hand"] },
+    { "id": "lumbricals-hand", "nameZh": "手蚓狀肌", "nameEn": "Lumbricals (hand)", "region": "手臂", "layer": "深層", "meshes": ["Lumbrical muscles of hand"] },
+    { "id": "dorsal-interossei-hand", "nameZh": "手背側骨間肌", "nameEn": "Dorsal interossei (hand)", "region": "手臂", "layer": "深層", "meshes": ["Dorsal interossei muscles of hand"] },
+    { "id": "palmar-interossei", "nameZh": "掌側骨間肌", "nameEn": "Palmar interossei", "region": "手臂", "layer": "深層", "meshes": ["Palmar interossei muscles"] }
+  ],
+  "excludedMeshes": [
+    "Rectus abdominis muscle",
+    "Pyramidalis muscle",
+    "External abdominal oblique muscle",
+    "Internal abdominal oblique muscle",
+    "Transversus abdominis muscle",
+    "Linea alba",
+    "External intercostal muscles",
+    "Internal intercostal muscles",
+    "Innermost intercostal muscles",
+    "Transversus thoracis muscle",
+    "Diaphragm",
+    "Coccygeus muscle",
+    "Iliococcygeus muscle",
+    "Pubococcygeus muscle",
+    "Pubo-analis muscle",
+    "Tendinous arch of levator ani",
+    "External anal sphincter",
+    "Iliopectineal arch"
+  ]
+}

@@ -1,0 +1,11 @@
+node_modules/
+dist/
+*.tsbuildinfo
+test-results/
+playwright-report/
+playwright/.cache/
+
+# 3D 模型原始檔（Blender / Z-Anatomy），只納入處理後的 glb
+model-source/
+*.blend
+*.blend1

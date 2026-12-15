@@ -1,0 +1,421 @@
+{
+  "problems": [
+    {
+      "id": "mouse-typing",
+      "title": "長時間握滑鼠／打字",
+      "symptoms": [
+        "前臂、手腕痠緊，手指僵硬",
+        "手肘外側（網球肘的位置）或內側痠痛",
+        "肩頸僵硬，肩膀往前縮、圓肩",
+        "偶爾手指發麻"
+      ],
+      "steps": [
+        {
+          "areaId": "neck-back",
+          "instruction": "先拿捏後頸與肩上，讓整條手臂的「上游」先放鬆",
+          "duration": "約 2 分鐘"
+        },
+        {
+          "areaId": "chest",
+          "instruction": "揉開鎖骨下方的胸前，改善圓肩",
+          "duration": "每側約 1 分鐘"
+        },
+        {
+          "areaId": "elbow",
+          "instruction": "輕揉手肘外側與內側骨頭下方的肌肉",
+          "duration": "每側約 1 分鐘"
+        },
+        {
+          "areaId": "forearm-back",
+          "instruction": "從手肘外側往手腕方向揉，再按壓最痠的點",
+          "duration": "每側約 2 分鐘"
+        },
+        {
+          "areaId": "forearm-front",
+          "instruction": "從手肘內側往手腕方向揉、推",
+          "duration": "每側約 2 分鐘"
+        },
+        {
+          "areaId": "wrist",
+          "instruction": "輕摩手腕一圈，掌側只用輕力道",
+          "duration": "每側約 1 分鐘"
+        },
+        {
+          "areaId": "palm",
+          "instruction": "揉大魚際與虎口的厚肉",
+          "duration": "每手約 1 分鐘"
+        }
+      ],
+      "homeStretches": [
+        {
+          "areaId": "forearm-back",
+          "stretchName": "伸腕肌伸展"
+        },
+        {
+          "areaId": "forearm-front",
+          "stretchName": "屈腕肌伸展"
+        },
+        {
+          "areaId": "chest",
+          "stretchName": "門框擴胸"
+        },
+        {
+          "areaId": "neck-back",
+          "stretchName": "上斜方肌伸展"
+        },
+        {
+          "areaId": "forearm-back",
+          "stretchName": "伸腕肌離心訓練"
+        }
+      ],
+      "cautions": [
+        "手指持續麻木、半夜麻醒、手部無力或拿東西容易掉，可能是神經受壓（例如腕隧道症候群），建議就醫",
+        "手肘或手腕紅腫熱痛、剛受傷時不要按",
+        "按摩只能暫時放鬆，建議客人調整滑鼠與鍵盤的高度，每 30–60 分鐘起身活動、做一次伸展"
+      ],
+      "evidence": {
+        "level": "很低",
+        "summary": "Cochrane 回顧（44 個研究）發現，電腦工作造成的手臂、頸肩不適，沒有任何單一治療有強力證據；調整人體工學在長期有些幫助。另一個試驗中，上班族每天 2 次頸肩伸展、連續 4 週，頸痛降低約 1.4 分（0–10）。手肘外側痛（網球肘）以伸腕肌運動為主。",
+        "sources": [
+          {
+            "label": "Verhagen 2013，Cochrane 系統性回顧",
+            "url": "https://doi.org/10.1002/14651858.CD008742.pub2"
+          },
+          {
+            "label": "Tunwattanapong 2016，Clin Rehabil",
+            "url": "https://doi.org/10.1177/0269215515575747"
+          },
+          {
+            "label": "Karanasios 2021，BJSM 統合分析",
+            "url": "https://doi.org/10.1136/bjsports-2020-102525"
+          }
+        ]
+      },
+      "reviewed": false
+    },
+    {
+      "id": "heavy-lifting",
+      "title": "長時間搬重物",
+      "symptoms": [
+        "下背痠痛，彎腰或起身時特別緊",
+        "臀部與大腿後側緊繃",
+        "肩頸、上背痠，肩膀沉重",
+        "前臂與手掌握力疲勞"
+      ],
+      "steps": [
+        {
+          "areaId": "lumbar",
+          "instruction": "先揉開腰的兩側，再側臥按壓腰的外側",
+          "duration": "約 3 分鐘"
+        },
+        {
+          "areaId": "buttock",
+          "instruction": "大範圍揉臀，再點按臀部深處的硬點",
+          "duration": "每側約 2 分鐘"
+        },
+        {
+          "areaId": "thigh-back",
+          "instruction": "沿大腿後側從膝蓋往臀部推",
+          "duration": "每側約 2 分鐘"
+        },
+        {
+          "areaId": "between-scapulae",
+          "instruction": "沿肩胛骨內緣由上往下推",
+          "duration": "約 2 分鐘"
+        },
+        {
+          "areaId": "neck-back",
+          "instruction": "拿捏肩上，放鬆扛重物後的肩頸",
+          "duration": "約 2 分鐘"
+        },
+        {
+          "areaId": "forearm-front",
+          "instruction": "揉推前臂掌側，放鬆握力用的肌肉",
+          "duration": "每側約 1 分鐘"
+        }
+      ],
+      "homeStretches": [
+        {
+          "areaId": "lumbar",
+          "stretchName": "仰臥抱膝"
+        },
+        {
+          "areaId": "buttock",
+          "stretchName": "仰臥翹腳拉臀"
+        },
+        {
+          "areaId": "thigh-back",
+          "stretchName": "坐姿拉大腿後側"
+        },
+        {
+          "areaId": "between-scapulae",
+          "stretchName": "坐姿拱背伸展"
+        }
+      ],
+      "cautions": [
+        "搬重物後突然腰痛，並且腳麻、腳無力或大小便異常，可能是椎間盤問題，應先就醫，不要按摩",
+        "急性閃到腰 48 小時內不要重按，以休息與冰敷為主",
+        "建議客人搬東西時蹲下、用腿出力，東西盡量貼近身體"
+      ],
+      "evidence": {
+        "level": "很低",
+        "summary": "沒有找到針對搬重物工作者的按摩研究；搬運技巧訓練本身也無法預防背痛。一般下背痛的研究顯示按摩只有短期效果，最好搭配運動。",
+        "sources": [
+          {
+            "label": "Cochrane CD005958，搬運訓練與背痛",
+            "url": "https://doi.org/10.1002/14651858.CD005958.pub3"
+          },
+          {
+            "label": "Furlan 2015，Cochrane 系統性回顧",
+            "url": "https://doi.org/10.1002/14651858.CD001929.pub3"
+          },
+          {
+            "label": "NICE NG59 下背痛指引",
+            "url": "https://www.nice.org.uk/guidance/ng59/chapter/Recommendations"
+          }
+        ]
+      },
+      "reviewed": false
+    },
+    {
+      "id": "sitting",
+      "title": "長時間久坐",
+      "symptoms": [
+        "下背與薦骨附近痠，久坐後站起來卡卡的",
+        "臀部痠或麻，坐骨附近不舒服",
+        "大腿後側緊，彎腰摸不到地",
+        "肩頸僵硬"
+      ],
+      "steps": [
+        {
+          "areaId": "lumbar",
+          "instruction": "揉開腰的兩側長條肌肉",
+          "duration": "約 2–3 分鐘"
+        },
+        {
+          "areaId": "sacrum",
+          "instruction": "輕摩薦骨，再沿兩側邊緣按壓",
+          "duration": "約 1–2 分鐘"
+        },
+        {
+          "areaId": "buttock",
+          "instruction": "揉臀，再點按臀部中央深處",
+          "duration": "每側約 2 分鐘"
+        },
+        {
+          "areaId": "thigh-back",
+          "instruction": "沿大腿後側推、拿，放鬆被坐緊的肌肉",
+          "duration": "每側約 2 分鐘"
+        },
+        {
+          "areaId": "thigh-front",
+          "instruction": "推大腿前側，放鬆久坐縮短的髖部前方",
+          "duration": "每側約 1–2 分鐘"
+        },
+        {
+          "areaId": "neck-back",
+          "instruction": "最後拿捏肩上，處理久坐低頭的肩頸",
+          "duration": "約 2 分鐘"
+        }
+      ],
+      "homeStretches": [
+        {
+          "areaId": "buttock",
+          "stretchName": "仰臥翹腳拉臀"
+        },
+        {
+          "areaId": "thigh-back",
+          "stretchName": "坐姿拉大腿後側"
+        },
+        {
+          "areaId": "thigh-front",
+          "stretchName": "站姿拉大腿前側"
+        },
+        {
+          "areaId": "lumbar",
+          "stretchName": "仰臥抱膝"
+        }
+      ],
+      "cautions": [
+        "臀部痛並往腳放射、腳麻或無力時，建議就醫",
+        "孕婦不可俯臥，改用側臥處理腰臀",
+        "建議客人每 30–60 分鐘起身走動，坐下時腳踩地、背靠椅背"
+      ],
+      "evidence": {
+        "level": "低",
+        "summary": "久坐的上班族用坐墊感應器提醒定時起身活動（每次約 3 分鐘），6 個月內新發生下背痛的比例從 33% 降到 9%（單一群集隨機試驗）。沒有找到專門針對久坐的按摩研究，按摩只能當輔助，起身活動更重要。",
+        "sources": [
+          {
+            "label": "Waongenngarm 2021，Scand J Work Environ Health",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8091075/"
+          }
+        ]
+      },
+      "reviewed": false
+    },
+    {
+      "id": "phone",
+      "title": "低頭滑手機",
+      "symptoms": [
+        "後頸與肩上僵硬痠痛",
+        "頭痛、後腦勺緊",
+        "上背兩肩胛之間痠，駝背、圓肩",
+        "拇指與手腕痠"
+      ],
+      "steps": [
+        {
+          "areaId": "neck-back",
+          "instruction": "拿捏肩上，再沿頸椎兩側由上往下按壓",
+          "duration": "約 3 分鐘"
+        },
+        {
+          "areaId": "neck-side",
+          "instruction": "輕拿、輕揉脖子側邊，力道要輕",
+          "duration": "每側約 1 分鐘"
+        },
+        {
+          "areaId": "between-scapulae",
+          "instruction": "沿肩胛骨內緣推，再點按緊繃的點",
+          "duration": "約 2 分鐘"
+        },
+        {
+          "areaId": "chest",
+          "instruction": "揉開鎖骨下方的胸前，改善圓肩",
+          "duration": "每側約 1 分鐘"
+        },
+        {
+          "areaId": "wrist",
+          "instruction": "輕摩手腕，特別是拇指側",
+          "duration": "每側約 1 分鐘"
+        },
+        {
+          "areaId": "palm",
+          "instruction": "揉拇指根部的大魚際",
+          "duration": "每手約 1 分鐘"
+        }
+      ],
+      "homeStretches": [
+        {
+          "areaId": "neck-back",
+          "stretchName": "上斜方肌伸展"
+        },
+        {
+          "areaId": "neck-side",
+          "stretchName": "側頸伸展"
+        },
+        {
+          "areaId": "chest",
+          "stretchName": "門框擴胸"
+        },
+        {
+          "areaId": "palm",
+          "stretchName": "手指與手掌伸展"
+        }
+      ],
+      "cautions": [
+        "頭痛劇烈、突然發生，或伴隨嘔吐、視力模糊、手臂無力時，立即就醫，不要按摩",
+        "頸部按摩力道放輕，避開脖子正前方",
+        "建議客人把手機拿高到接近眼睛的高度，減少低頭的角度"
+      ],
+      "evidence": {
+        "level": "低",
+        "summary": "治療性運動能改善頭部前傾的角度，並中度減輕頸痛；沒有研究顯示按摩能矯正姿勢，頭部前傾和頸痛的關係也還不確定。頸部按摩本身只有短期效果，而且每次 60 分鐘、每週 2–3 次才明顯。",
+        "sources": [
+          {
+            "label": "Sheikhhoseini 2018，頭部前傾統合分析",
+            "url": "https://doi.org/10.1016/j.jmpt.2018.02.002"
+          },
+          {
+            "label": "Gross 2024，Cochrane 系統性回顧",
+            "url": "https://doi.org/10.1002/14651858.CD004871.pub5"
+          },
+          {
+            "label": "Sherman 2014，Ann Fam Med",
+            "url": "https://doi.org/10.1370/afm.1602"
+          }
+        ]
+      },
+      "reviewed": false
+    },
+    {
+      "id": "standing",
+      "title": "長時間久站",
+      "symptoms": [
+        "小腿肚緊，腿腫腫的，晚上容易抽筋",
+        "腳底與腳跟痛",
+        "膝蓋後方緊",
+        "下背痠"
+      ],
+      "steps": [
+        {
+          "areaId": "sole",
+          "instruction": "沿足弓從腳跟往腳趾推，再點按痠點",
+          "duration": "每腳約 2 分鐘"
+        },
+        {
+          "areaId": "calf",
+          "instruction": "拿捏小腿肚，再從腳跟往膝蓋方向推",
+          "duration": "每側約 2 分鐘"
+        },
+        {
+          "areaId": "shin",
+          "instruction": "沿小腿骨頭外側的肌肉往膝蓋推",
+          "duration": "每側約 1 分鐘"
+        },
+        {
+          "areaId": "popliteal",
+          "instruction": "輕摩膝蓋後方，不壓中央",
+          "duration": "每側約 1 分鐘"
+        },
+        {
+          "areaId": "thigh-back",
+          "instruction": "沿大腿後側推，幫助整條腿放鬆",
+          "duration": "每側約 1–2 分鐘"
+        },
+        {
+          "areaId": "lumbar",
+          "instruction": "最後揉開腰的兩側",
+          "duration": "約 2 分鐘"
+        }
+      ],
+      "homeStretches": [
+        {
+          "areaId": "calf",
+          "stretchName": "弓箭步推牆"
+        },
+        {
+          "areaId": "sole",
+          "stretchName": "坐姿扳腳趾拉足底"
+        },
+        {
+          "areaId": "popliteal",
+          "stretchName": "坐姿勾腳拉膝後"
+        },
+        {
+          "areaId": "lumbar",
+          "stretchName": "仰臥抱膝"
+        }
+      ],
+      "cautions": [
+        "小腿單側紅腫熱痛、按壓很痛，可能是靜脈血栓，不要按摩並建議就醫",
+        "有明顯靜脈曲張的地方只輕摩，方向由下往上",
+        "糖尿病客人的腳底力道放輕，並注意檢查皮膚有沒有傷口"
+      ],
+      "evidence": {
+        "level": "很低",
+        "summary": "沒有找到按摩改善久站腿部疲勞的研究。唯一的試驗發現壓力襪能減輕空服員的腿部疲勞；地墊、坐站交替、合適的鞋與鞋墊也常被建議，但都缺乏嚴謹研究。",
+        "sources": [
+          {
+            "label": "Robertson 2013，Cochrane 系統性回顧",
+            "url": "https://doi.org/10.1002/14651858.CD006345.pub3"
+          },
+          {
+            "label": "Waters 2015，Rehabil Nurs",
+            "url": "https://doi.org/10.1002/rnj.166"
+          }
+        ]
+      },
+      "reviewed": false
+    }
+  ]
+}

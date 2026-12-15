@@ -1,0 +1,19 @@
+name: 使用體驗與功能建議
+description: 哪裡不好用、看不懂，或希望增加的功能
+labels: ["建議"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: 建議內容
+      description: 你想做什麼、遇到什麼困難，或希望怎麼改
+    validations:
+      required: true
+  - type: dropdown
+    id: device
+    attributes:
+      label: 使用的裝置（選填）
+      options:
+        - 電腦
+        - 平板
+        - 手機
