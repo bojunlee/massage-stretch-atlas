@@ -217,6 +217,19 @@ describe('選取狀態', () => {
       expect(state.history).toEqual([]);
     });
 
+    it('看常見問題時在 3D 上點了其他部位，返回會回到該常見問題，而不是常見問題列表', () => {
+      let state = selectionReducer(faq, { type: 'selectProblem', problemId: 'sitting' });
+      state = selectionReducer(state, { type: 'selectArea', areaId: 'forearm-back' });
+
+      expect(state.selectedAreaId).toBe('forearm-back');
+
+      state = selectionReducer(state, { type: 'back' });
+
+      expect(state.selectedProblemId).toBe('sitting');
+      expect(state.selectedAreaId).toBeNull();
+      expect(state.mode).toBe('按摩部位');
+    });
+
     it('打開常見問題會切到按摩部位模式，3D 才看得到要按的部位', () => {
       const inMuscleMode = selectionReducer(faq, { type: 'setMode', mode: '肌肉・深層' });
 

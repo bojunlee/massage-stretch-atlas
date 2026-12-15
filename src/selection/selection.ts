@@ -84,8 +84,12 @@ export function selectionReducer(state: SelectionState, action: SelectionAction)
     // 從清單或 3D 直接選取：重新開始，不保留返回歷程
     case 'select':
       return { ...selectMuscle(state, action.muscleId, action.layer), history: [] };
+    // 例外：看常見問題時清單是隱藏的，只能從 3D 點，點完要能返回該常見問題
     case 'selectArea':
-      return { ...selectArea(state, action.areaId), history: [] };
+      return {
+        ...selectArea(state, action.areaId),
+        history: state.selectedProblemId ? [...state.history, currentView(state)] : [],
+      };
     case 'selectProblem':
       return { ...state, ...NOTHING_SELECTED, selectedProblemId: action.problemId, mode: '按摩部位', history: [] };
     case 'setPanelTab':
